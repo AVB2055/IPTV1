@@ -57,8 +57,6 @@ https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXM
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 #EXTINF:-1 group-title="👁Информационные" ,Euronews Russian [СМИ иноагент]
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
-#EXTINF:-1 group-title="👁Информационные",News Front TV
-https://tv.2kita.com/stream/index.m3u8
 #EXTINF:-1 tvg-id="TVBRICSRussian.ru@" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="👁Информационные",TV BRICS Russian
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="👁Информационные",RTVi
@@ -131,16 +129,12 @@ http://v4.proofix.ru/0mir/index.m3u8
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=URw1qTUBYJppc4IY-gE4ew&e=2070450931&scheme=https
 #EXTINF:-1 group-title="🔎Познавательные",The Fishing and Hunting
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-#EXTINF:-1 group-title="🔎Познавательные",Плюс минус 16
-http://media.16pm.ru/live/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="🔎Познавательные",Продвижение
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=WHZZBfXapQyglWukVMsSvw&e=2071742700&scheme=https
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="🔎Познавательные",Просвещение
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 group-title="🔎Познавательные",РЖД
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🔎Познавательные",Тайна
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=k9bDH53DPY73h1vlbcNhzQ&e=2071743709&scheme=https
 #EXTINF:-1 group-title="🔎Познавательные",Тео-ТВ
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
 #EXTINF:-1 group-title="🔎Познавательные",ЮУрГУ-ТВ
@@ -209,8 +203,6 @@ https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=DM
 https://30a-tv.com/feeds/720p/6.m3u8
 #EXTINF:-1 group-title="🎶Музыкальные" ,Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:-1 group-title="🎶Музыкальные" ,Afrobeats TV
-https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 group-title="🎶Музыкальные" ,70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
 #EXTINF:-1 group-title="🎶Музыкальные" ,V2BEAT TV
@@ -277,8 +269,6 @@ https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Русский Иллюзион
 http://185.46.16.239:8000/Russkiy_Illyuzion
-
-
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/126?unique=2026-02-20+01%3A57%3A49.533570&access_token=2a7cd4ef-01dc-448f-9d01-128118de1baa" group-title="🎬Kinowalk TV  Not 24-7" ,Blockbusters Time 🎦-🌕
 https://kinowalk.hopto.org/blockbusterstime_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/123?unique=2026-07-25+14%3A22%3A30.153830&access_token=4c53055d-6634-4781-a1e5-8be0b7bc16c6" group-title="🎬Kinowalk TV  Not 24-7" ,MovieToper 🎦-️🌕
@@ -531,7 +521,6 @@ https://kinowalk.hopto.org/kinoteka_full_hd_top_live
 https://kinowalk.hopto.org/kinofon_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="🎬Kinowalk TV  Not 24-7" ,STRIMACH 🧒-🌑
 http://kinowalk.hopto.org/strimach_live
-
 #EXTINF:-1 group-title="🛡️Дубль",Первый канал (копия 1)
 http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1 group-title="🛡️Дубль" ,Россия 1 (копия 1)
@@ -658,8 +647,6 @@ http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/index.m3u8
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🛡️Дубль" ,РЖД HD (копия 1)
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🛡️Дубль" ,Тайна HD (копия 1)
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=GmFSizHee8DpOJI6J0bwMA&e=2067815807&scheme=https
 #EXTINF:-1 group-title="🛡️Дубль" ,Тайна (копия 2)
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=V1-tEw5Cpojw6jhxNF9IMw&e=2066519764&scheme=https
 #EXTINF:-1 group-title="🛡️Дубль" ,Калейдоскоп ТВ (копия 1)
