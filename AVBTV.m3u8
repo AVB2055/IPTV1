@@ -153,11 +153,6 @@ http://vod.tuva.ru/myplanet/index.m3u8
 http://cdn-01.bonus-tv.ru:80/Kaleidoskop_edge/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",TVM Channel
 http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
-#EXTINF:-1  group-title="#EXTINF:-1  group-title="🔎Познавательные",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1  group-title="🔎Познавательные",Наука 2.0
-http://vod.tuva.ru/nauka2/index.m3u8",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Наука 2.0
 http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Первый Туристический
@@ -563,9 +558,6 @@ http://vod.tuva.ru/nst/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",ЗОВ ТВ Black
 https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8
-#EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",ЗОВ ТВ RED
-https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8
-
 
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/126?unique=2026-02-20+01%3A57%3A49.533570&access_token=2a7cd4ef-01dc-448f-9d01-128118de1baa" group-title="🎬Kinowalk TV  Not 24-7",Blockbusters Time 🎦-🌕
 https://kinowalk.hopto.org/blockbusterstime_live
