@@ -73,8 +73,6 @@ http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
 http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-id="Moscow 24" group-title="👁Информационные",Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
-#EXTINF:-1  group-title="👁Информационные",Настоящее время [СМИ иноагент]
-https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
 #EXTINF:-1  group-title="👁Информационные",ОСН
 https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
 #EXTINF:-1  group-title="👁Информационные",ПРНК
@@ -151,8 +149,6 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",ЮУрГУ-ТВ
 https://tvrlive.susu.ru/1800k/playlist.m3u8
-#EXTINF:-1  group-title="🔎Познавательные",История
-http://185.46.16.239:8000/Istoriya
 #EXTINF:-1  group-title="🔎Познавательные",Новое Телевидение
 http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Наука 2.0
@@ -191,10 +187,6 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1  tvg-id="NTVStyle.ru@SD" tvg-logo="https://i.imgur.com/rX6K6qT.png" group-title="🔎Познавательные",НТВ Стиль
 https://cdn.ntv.ru/th_style/playlist.m3u8
-#EXTINF:-1  tvg-id="OtkritiymirZdorove.ru@SD" tvg-logo="https://i.imgur.com/7orZOJA.png" group-title="🔎Познавательные",Открытый мир. Здоровье
-https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1  tvg-id="Home4K.ru@SD" tvg-logo="https://i.imgur.com/3UXk7JR.png" group-title="🔎Познавательные",Home 4K
-http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1  tvg-id="KulinarTV.ru@SD" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="🔎Познавательные",Кулнар ТВ
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1  tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" group-title="🔎Познавательные",Телекафе
@@ -322,8 +314,6 @@ https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-237ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Stingray Thai Pop
 https://lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎧Музыкальные",Stingray Greatest Hits
-https://lotus.stingray.com/manifest/ose-455ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Stingray Qello Concerts by Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Stingray Classic Rock
@@ -394,6 +384,12 @@ http://web.onair-radio.eu:1935/video/video/chunklist.m3u8
 http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Trace Urban HD
 https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1  group-title="🎧Музыкальные",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1  group-title="🎧Музыкальные",Power Turk [TR]
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1  group-title="🎧Музыкальные",Power Dance
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Spirit TV
@@ -404,8 +400,6 @@ http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Retro TV
 https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w2024688549.m3u8
-#EXTINF:-1  group-title="🎧Музыкальные",Шансон ТВ
-https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",Матур ТВ
 https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 #EXTINF:-1  group-title="🎧Музыкальные",COMPANY TV HD
@@ -452,16 +446,6 @@ http://178.134.1.158:8081/viasatsport/index.m3u8
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=62YA56HThqaPRiNQeIIuFA&e=2066519932&scheme=https
 #EXTINF:-1  group-title="⛹🏿Спортивные",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч ТВ
-http://185.46.16.239:8000/Match_TV
-#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Арена
-http://185.46.16.239:8000/Match_Arena
-#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Страна
-http://185.46.16.239:8000/Match_Nash_Sport
-#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Игра
-http://185.46.16.239:8000/Match_Igra
-#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Бокс ТВ
-http://185.46.16.239:8000/Eurosport_1
 #EXTINF:-1  group-title="⛹🏿Спорткомплекс",MMA-TV
 http://tv.ttk.mx:9196
 #EXTINF:-1  group-title="⛹🏿Спорткомплекс",Viasat Sport
@@ -592,8 +576,6 @@ https://stream.smotrim.ru/hls/fasttv07/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Смотрим 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
-#EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Русский Иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Победа
 https://streaming.thestream.cyou/live/43.m3u8
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Дорама
@@ -656,10 +638,6 @@ https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1  tvg-id="Smotrim100Gorkogo.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" group-title="🎦📺Фильмы 🔹 Сериалы",Smotrim 100% Gorkogo (1080p)
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
-#EXTINF:-1  tvg-id="StarCinema.ru@SD" tvg-logo="https://i.imgur.com/5sis895.png" group-title="🎦📺Фильмы 🔹 Сериалы",Star Cinema
-https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:-1  tvg-id="StarFamily.ru@SD" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="🎦📺Фильмы 🔹 Сериалы",Star Family (1080p)
-https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1  tvg-id="TV21.ru@SD" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="🎦📺Фильмы 🔹 Сериалы",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1  tvg-id="Smotrim100Detskoe.ru@SD" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="🎦📺Фильмы 🔹 Сериалы",Смотрим 100% Детское
@@ -702,8 +680,6 @@ https://kinowalk.hopto.org/lampotv_live
 http://kinowalk.hopto.org/vhs90e_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/206?unique=2026-02-24+17%3A40%3A47.422997&access_token=57151376-0a1e-4bbb-958e-3fc45e2f2b28" group-title="🎬Kinowalk TV  Not 24-7",У КРАЯ БЕЗДНЫ 📺🔎⛹🏿-🌕
 https://kinowalk.hopto.org/ddator_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/363?unique=2026-08-18+07%3A20%3A13.536964&access_token=35a15753-cc7e-4388-b0fb-13285d78a8e6" group-title="🎬Kinowalk TV  Not 24-7",VB-All-In-One 🎦-🟡
-http://kinowalk.hopto.org/vb-all-in-one_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/343?unique=2026-07-28+12%3A07%3A52.299856&access_token=9c11dbb4-9944-44c9-ba7b-09ce00c885b4" group-title="🎬Kinowalk TV  Not 24-7",SANSEY_RU 🎶-🟡
 http://kinowalk.hopto.org/sansey_ru_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/347?unique=2026-07-28+12%3A11%3A30.141066&access_token=45e61d27-efa2-4e8c-a01e-05a8cbe39305" group-title="🎬Kinowalk TV  Not 24-7",OldClip TV 🎶-🟡
@@ -716,8 +692,6 @@ http://kinowalk.hopto.org/dak3767_live
 https://kinowalk.hopto.org/kinolampa_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/144?unique=2026-02-20+01%3A57%3A49.533570&access_token=727fd810-96be-4f07-97df-b005856b3d17" group-title="🎬Kinowalk TV  Not 24-7",serial4u 📺-🌕
 https://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/364?unique=2026-08-18+15%3A58%3A59.400531&access_token=6aef4408-c919-4c26-8ca9-156a3ca30eb4" group-title="🎬Kinowalk TV  Not 24-7",VB_GH_and_RandB 🎶-🟡
-http://kinowalk.hopto.org/gh_and_randb_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/124?unique=2026-07-25+13%3A44%3A26.077501&access_token=f037e8a6-3dab-48b7-916a-625f52c1c10e" group-title="🎬Kinowalk TV  Not 24-7",TimeToHorror 🎦-🌕
 https://kinowalk.hopto.org/timetohorror_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/370?unique=2026-08-22+02%3A23%3A45.911848&access_token=d28a4b8e-a3c2-497b-8547-0754c45dadea" group-title="🎬Kinowalk TV  Not 24-7",Kinowalk_tv 🎦-🌕
@@ -730,8 +704,6 @@ https://kinowalk.hopto.org/backtotheussr_live
 http://kinowalk.hopto.org/muzcoverradio_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/154?unique=2026-02-20+01%3A57%3A49.533570&access_token=d9bdbd95-818b-47ce-afbb-f4b030cb55ed" group-title="🎬Kinowalk TV  Not 24-7",Тоха Киноман 🎦🧒-🌕
 https://kinowalk.hopto.org/kinomania_stream_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/362?unique=2026-08-18+06%3A06%3A40.073859&access_token=975d1554-c87e-42f0-94dd-20a5867139f1" group-title="🎬Kinowalk TV  Not 24-7",Мультфильмы VHS 🧒-🟡
-http://kinowalk.hopto.org/myvhs_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/344?unique=2026-07-28+12%3A08%3A53.376419&access_token=2b06a826-73eb-4ef0-ae60-ce714a327e16" group-title="🎬Kinowalk TV  Not 24-7",CZM Music 🎶-🟡
 http://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1  tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4" group-title="🎬Kinowalk TV  Not 24-7",Solo ink 🎦📺🧒♣︎-🟡
@@ -752,8 +724,6 @@ https://kinowalk.hopto.org/jtxonline_live
 http://kinowalk.hopto.org/channel36774366_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/170?unique=2026-02-20+01%3A57%3A49.533570&access_token=d1125d21-53c0-4f17-88e7-9176f005aa22" group-title="🎬Kinowalk TV  Not 24-7",Тоха Стрим 🎦📺🔎🎶♣︎-🌕
 https://kinowalk.hopto.org/toxa_stream_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/366?unique=2026-08-18+20%3A53%3A33.152019&access_token=ab8049e5-d7f3-404c-8c36-3d85b5f1869e" group-title="🎬Kinowalk TV  Not 24-7",VBRusDancePops80-90 🎶-🟡
-http://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/360?unique=2026-08-17+19%3A25%3A23.235022&access_token=1b8ca5d4-8179-43aa-88e1-736d7d141bc9" group-title="🎬Kinowalk TV  Not 24-7",VB_EDH90sandDH90s 📺🎶-🟡
 http://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTINF:-1  tvg-logo="https://kinowalk.hopto.org/web/image/322/128x128?unique=2026-06-26%2012:35:54.250393&access_token=4e3d4986-59b7-43e8-9c30-29aaff262bb0" group-title="🎬Kinowalk TV  Not 24-7",1st_witch 🎦-🟡
@@ -776,8 +746,6 @@ http://kinowalk.hopto.org/re_boot_live
 https://kinowalk.hopto.org/kinopro_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/375?unique=2026-08-22+20%3A43%3A01.987892&access_token=d8de5b19-6457-47c2-a0a5-37881fd407b2" group-title="🎬Kinowalk TV  Not 24-7",Х-TV 🎦-🌖
 http://kinowalk.hopto.org/durkalive_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/131?unique=2026-04-18+14%3A59%3A01.656696&access_token=68e10dfb-bb95-4c50-ad98-3489a187164a" group-title="🎬Kinowalk TV  Not 24-7",Малдер Всё ТВ 🎦📺-🌖
-http://kinowalk.hopto.org/maldrvsetv_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/379?unique=2026-08-23+10%3A13%3A52.193697&access_token=a623ad3d-f8fe-4f32-8900-55e7566b086c" group-title="🎬Kinowalk TV  Not 24-7",Kira_freak1993 🧒-🌖
 http://kinowalk.hopto.org/kirafreak_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/223?unique=2026-02-24+17%3A40%3A47.422997&access_token=aeac466b-009a-4300-8fa5-98d138320129" group-title="🎬Kinowalk TV  Not 24-7",VHS кино 🎦📺🔎🧒-️🌖
@@ -802,8 +770,6 @@ https://kinowalk.hopto.org/miiz90x_live
 http://kinowalk.hopto.org/tytytv_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/270?unique=2026-04-19+06%3A48%3A44.166070&access_token=e0548209-0821-42f4-8c7e-c49cd294d8d2" group-title="🎬Kinowalk TV  Not 24-7",LifeZ 🎦📺♣︎-🌖
 https://kinowalk.hopto.org/zhekos_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/267?unique=2026-04-18+14%3A03%3A45.180595&access_token=ffcd971d-c1aa-4886-a11e-61acb9641ad9" group-title="🎬Kinowalk TV  Not 24-7",ВАСЬКИНЫ ЗАБАВЫ 🎦📝-🌖
-https://kinowalk.hopto.org/poe2proxodim_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/389?unique=2026-08-28+10%3A44%3A27.482546&access_token=6e779780-a06b-4715-b6dd-a607775eda5f" group-title="🎬Kinowalk TV  Not 24-7",Мир Ехо 📺-🌖
 http://kinowalk.hopto.org/mirdobro_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/238?unique=2026-03-03+11%3A23%3A02.745062&access_token=6abc5b0d-19e2-4267-a48c-eab799077191" group-title="🎬Kinowalk TV  Not 24-7",Disney XD 🧒-🌖
@@ -832,8 +798,6 @@ https://kinowalk.hopto.org/makarstrim_live
 https://kinowalk.hopto.org/kinojam_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/269?unique=2026-04-19+06%3A47%3A36.906330&access_token=7442a0d0-455b-4f89-bf9c-241a8dee7680" group-title="🎬Kinowalk TV  Not 24-7",Priest Kod 🎦️-🌗
 https://kinowalk.hopto.org/priest_kod_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/365?unique=2026-08-18+20%3A21%3A17.992894&access_token=16e1ca9b-0136-4dd6-b3e2-0be1b0ddb7d9" group-title="🎬Kinowalk TV  Not 24-7",VB-RusSerails 📺-🌗
-http://kinowalk.hopto.org/russerials_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/374?unique=2026-08-22+19%3A06%3A02.381591&access_token=fc4fd2e8-27db-4c33-9423-68ac534d0adc" group-title="🎬Kinowalk TV  Not 24-7",KinoБайт-Лучшие фильмы 📺-🌗
 http://kinowalk.hopto.org/moviebytes_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/227?unique=2026-02-26+21%3A01%3A05.977695&access_token=10a8f97e-805e-4fc3-843a-26a6db1a3422" group-title="🎬Kinowalk TV  Not 24-7",BOH 🎦📺🔎⛹🏿🎶♣︎-🌗
@@ -844,8 +808,6 @@ http://kinowalk.hopto.org/nezabudka_live
 https://kinowalk.hopto.org/dimpon_live
 #EXTINF:-1  tvg-logo="https://avatars.mds.yandex.net/i?id=d8bb932a618b126fd382904f1cde2371_sr-5429110-images-thumbs&n=13" group-title="🎬Kinowalk TV  Not 24-7",Maksim Films 🎦-🌗
 https://kinowalk.hopto.org/mmaxim0vich_live
-#EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/268?unique=2026-04-18+15%3A04%3A59.116434&access_token=8ff60785-7597-4b0f-b23e-e69f60a328af" group-title="🎬Kinowalk TV  Not 24-7",Дикарка 🎦-🌗
-https://kinowalk.hopto.org/dikarka_live
 #EXTINF:-1  tvg-logo="https://goodgame.ru/files/avatars/av_1116296_BCRx.png" group-title="🎬Kinowalk TV  Not 24-7",SeverTV 🎦-🌗
 http://kinowalk.hopto.org/severtv_live
 #EXTINF:-1  tvg-logo="http://kinowalk.hopto.org/static-content/logo/215?unique=2026-02-24+17%3A40%3A47.422997&access_token=29c6c26e-f6cc-4e76-a259-4b20a09c4491" group-title="🎬Kinowalk TV  Not 24-7",MAX LIVЕ 📺🎶-🌗
@@ -1121,8 +1083,6 @@ http://31.131.141.195:8000/play/1060/index.m3u8
 http://31.131.141.195:8000/play/1090/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",ТВЦ
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВЦ
-http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Рен ТВ
 http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Спас
@@ -1141,16 +1101,12 @@ http://31.131.141.195:8000/play/a002/index.m3u8
 http://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Пятница
 http://31.131.141.195:8000/play/2060/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Пятница!
-https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда
 http://31.131.141.195:8000/play/2070/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда HD
 http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Мир
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Мир
@@ -1173,18 +1129,12 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 http://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TV BRICS Russia
 https://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Tv Brics
-http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Вместе-РФ
 http://cdn-01.bonus-tv.ru:80/vmesterf/tracks-v1a1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Вместе-РФ HD
-https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Известия HD
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Известия
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Известия
-https://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",МИР 24 HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Мир 24 HD
@@ -1211,8 +1161,6 @@ https://streaming.televizor-24-tochka.ru/live/554.m3u8
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Загородная жизнь
 http://185.57.68.33/40/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда Плюс
-https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда Плюс HD
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Звезда Плюс HD
@@ -1271,8 +1219,6 @@ http://45.11.139.43:8555/8kanal/index.m3u8
 http://194.26.229.213/chdtv_rock/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Kiss TV
 http://livestream.siliconweb.com/live/kissfm/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Krone hit HD
-https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Шансон ТВ
 http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Шансон ТВ
@@ -1299,8 +1245,6 @@ https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gM
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=mPZ2z97b3j24PKD8bwFUzA&e=2069068451&scheme=https
 #EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Сериал
 http://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Сериал
-http://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Сериал HD
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Балабол
@@ -1319,8 +1263,6 @@ https://fs.uplink.kz/dorama/tracks-v1a1/mono.ts.m3u8?token=onlinetv
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTINF:-1  tvg-id="Russia1.ru@SD" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="🛡️ Резервные каналы",Россия 1
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:-1  tvg-id="Zvezda.ru@HD" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="🛡️ Резервные каналы",Звезда
-https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1  tvg-id="360News.ru@SD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="🛡️ Резервные каналы",360 Новости
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1  tvg-id="Russia24.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="🛡️ Резервные каналы",Россия 24
@@ -1335,8 +1277,6 @@ http://tv.ttk.mx:9006
 http://tv.ttk.mx:9003
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Москва 24
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_MOSKOV24/variant.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Большая Азия (HD ready)
-https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Мир (HD)
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Неизвестная Россия (HD)
@@ -1355,14 +1295,10 @@ https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunkli
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Союз (HD)
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Радость моя (WSVGA)
-http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TVM Channel (EDTV 576p)
 http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",FAN (HD)
 http://hlss.goodgame.ru/hls/157239.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кино 1 Int (768x432)
-http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Сериал (WSVGA)
 http://cdn2.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",UNIVER (WSVGA)
@@ -1375,8 +1311,6 @@ http://nashe1.hostingradio.ru:80/nashe-256
 http://dfm.hostingradio.ru/dfm128.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Мир
 http://icecast-mirtv.cdnvideo.ru:8000/radio_mir_256
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Радио на семи холмах
-http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Шансон
 http://chanson.hostingradio.ru:8041/chanson256.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Ваня
@@ -1387,8 +1321,6 @@ http://emgregion.hostingradio.ru:8064/moscow.retrofm.mp3
 http://hitfm.hostingradio.ru/hitfm128.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",h1 HD
 http://45.11.139.43:8555/h1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кулинар ТВ
-http://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Russischer Jahrmarkt
 https://api.alpaca.t62a.com/hls/9104/stream0.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Stingray Naturescape
@@ -1425,8 +1357,6 @@ https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
 https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Rock TV
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Meidan TV HD
-http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TRANCE IS STAR RADIO
 https://myradio24.org/tisradio_video.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",RADIO MILAZZO TV
@@ -1503,8 +1433,6 @@ https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
 https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",МузСоюз
-https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Первый HD
 http://tv.ttk.mx:9093
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Первый Канал
@@ -1721,534 +1649,6 @@ http://tv.ttk.mx:9007
 http://tv.ttk.mx:9195
 #EXTINF:-1  group-title="🛡️ Резервные каналы",МИР 24
 http://194.143.148.28:8080/Mir24/mpegts
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВЦ
-https://mhd128.iptv2022.com/p/_H3K65YTIBv2hYkSMy40yA,1743195601/streaming/tvc/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ Центр Int
-https://mhd128.iptv2022.com/p/kd9b62i39TCjCr6X7kg-uQ,1743195601/streaming/tvc_int/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ОТР
-https://mhd128.iptv2022.com/p/LNGuys_Pr1GIwtGvNUHvDQ,1743195601/streaming/otr/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Суббота
-https://mhd128.iptv2022.com/p/JOMxH-aLkCGhKaCjw2P_XQ,1743195602/streaming/superott/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС Love (+2)
-https://mhd128.iptv2022.com/p/1w-qgoTXba3K9OUDBhzTUg,1743195603/streaming/stsloveplus2/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС Love (+4)
-https://mhd128.iptv2022.com/p/3VzIzQsKzP7RUSqvB2gm_w,1743195603/streaming/stsloveplus4/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ю (+2)
-https://mhd128.iptv2022.com/p/PqenM_VFcpMpq-THmCnrvw,1743195603/streaming/channeluplus2/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ю (+7)
-https://mhd128.iptv2022.com/p/2BlykzTgF4z83WmnJS2eMw,1743195603/streaming/channeluplus7/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Суббота (+2)
-https://mhd128.iptv2022.com/p/xo6jQW_fX3rgR7ExzS15pg,1743195604/streaming/subbotaplus2/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Суббота (+4)
-https://mhd128.iptv2022.com/p/sQOHXwpMQKFGqCRbQljfWQ,1743195604/streaming/subbotaplus4/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ4 (+2)
-https://mhd128.iptv2022.com/p/Sg328q48dEzOmN5ph1HcHA,1743195604/streaming/tnt4plus2/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ4 (+4)
-https://mhd128.iptv2022.com/p/lKE_7ZRZLRiq5LxcF_a9ww,1743195604/streaming/tnt4plus4/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Солнце (+2)
-https://mhd128.iptv2022.com/p/jbNkMuL-WcDEG3ppJLODDA,1743195604/streaming/solnceplus2/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Че! (+2)
-https://mhd128.iptv2022.com/p/MVLFMrz6BzsiYI9da36elw,1743195604/streaming/cheplus2/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Че! (+4)
-https://mhd128.iptv2022.com/p/uffWQc1hdpoq5ZOiBgsUAw,1743195604/streaming/cheplus4/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Че! (+7)
-https://mhd128.iptv2022.com/p/3QygINBB2WFZf41GUSLrzg,1743195604/streaming/cheplus7/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",2х2 (+2)
-https://mhd128.iptv2022.com/p/nFiB6pXGc2Nyl95Ynn3IXw,1743195604/streaming/2x2plus2/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",2х2 (+4)
-https://mhd128.iptv2022.com/p/vrPtXDnjWT29KFHPkYdIvQ,1743195604/streaming/2x2plus4/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",HD Media
-https://mhd128.iptv2022.com/p/8EBsRMvIijXXqYaSdEY8KA,1743195605/streaming/hdmedia/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",КиноМеню HD
-https://mhd128.iptv2022.com/p/IGhWCamJ6Xi_ZXuH-9v54w,1743195605/streaming/kinomenu/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Киносемья
-https://mhd128.iptv2022.com/p/s2amAXyc4SthHdovjSgb8w,1743195605/streaming/film-families/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Киносвидание
-https://mhd128.iptv2022.com/p/d4G5SCfRvD4tqTJ7B9nASg,1743195605/streaming/film-watching/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кинохит
-https://mhd128.iptv2022.com/p/drgXaRMgJM1TU8JK3K_UYw,1743195605/streaming/film-hit/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мужское кино
-https://mhd128.iptv2022.com/p/vk2GBg6uvQA3OStDUC2Bgw,1743195605/streaming/male-movie/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Киноужас
-https://mhd128.iptv2022.com/p/3lsLR7W5XsHUNuddA5q1dg,1743195605/streaming/kinoujas/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Индийское кино
-https://mhd128.iptv2022.com/p/-cjB3YypC08x8kpUaFFulw,1743195605/streaming/india/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Киносерия
-https://mhd128.iptv2022.com/p/s1qj8IfjercIvJbaSmb61g,1743195605/streaming/kinoseria/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Родное кино
-https://mhd128.iptv2022.com/p/tNQrShm5wyZQIWq9MnHFvA,1743195605/streaming/rodnoe/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Киномикс
-https://mhd128.iptv2022.com/p/2EIBn3WoZAsWbKHF7ANCCQ,1743195605/streaming/kinomix/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Наше новое кино
-https://mhd128.iptv2022.com/p/hsqHKAWjner5iAMEgYXbjQ,1743195605/streaming/nashe_n_kino/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",КиноСезон
-https://mhd128.iptv2022.com/p/iay3qfSgg91HlGbDu5AHGQ,1743195605/streaming/kinosezon/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Блокбастер
-https://mhd128.iptv2022.com/p/yEjM8Z5BFpg95Coj61X7mA,1743195605/streaming/blokbaster/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Про любовь
-https://mhd128.iptv2022.com/p/nunW-s0f9f-30-t0vCTHkw,1743195606/streaming/prolubov/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Наше мужское
-https://mhd128.iptv2022.com/p/qqcimwog0bhhys_9EAJpYA,1743195606/streaming/nashemuzskoe/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Хит HD
-https://mhd128.iptv2022.com/p/ADZO96uYmWvxm_5CKgL-cA,1743195606/streaming/hit/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Наш кинопоказ
-https://mhd128.iptv2022.com/p/CUDwquTIYfOZE_QkQiKEIA,1743195606/streaming/nashpokaz/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Камеди
-https://mhd128.iptv2022.com/p/8VO12FEHe0J_rHVcA54oZQ,1743195606/streaming/kamedi/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Индия
-https://mhd128.iptv2022.com/p/kxk9fzninJ2VBq9MwWyXDw,1743195606/streaming/zeetv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ключ HD
-https://mhd128.iptv2022.com/p/7qpqCL_DdntVC59gA6B0uQ,1743195606/streaming/kluchhd/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Timeless Dizi Channel
-https://mhd128.iptv2022.com/p/Fci2k2jm-LmQb6nm7EmZUg,1743195606/streaming/dizitv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Kinoliving
-https://mhd128.iptv2022.com/p/FX8gp56NuujUB8nzkSNcWQ,1743195606/streaming/kinoliving/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Star Family
-https://mhd128.iptv2022.com/p/JtBY_xX8Ebzd2czOxXPmKA,1743195606/streaming/star_family/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Star Cinema
-https://mhd128.iptv2022.com/p/n3MM5ZwNQ4PqEcC5viQP4g,1743195606/streaming/star_cinema/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Bolt
-https://mhd128.iptv2022.com/p/M1TzIdRZOoBW_n0L9Fzq4w,1743195606/streaming/bolt/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",.Red
-https://mhd128.iptv2022.com/p/IIqQ7ZfZv8ikH-OdERLBIA,1743195606/streaming/red/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",.Sci-Fi
-https://mhd128.iptv2022.com/p/GbfdufxWHNmyy1N4a4FHNg,1743195606/streaming/sci-fi/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",.Black
-https://mhd128.iptv2022.com/p/o-NDCHKh9si4ZCcvQffdHw,1743195606/streaming/black/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Novella TV
-https://mhd128.iptv2022.com/p/jmVzlpgad9p7U4eQOBdP8w,1743195606/streaming/telenovella/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Horror TV
-https://mhd128.iptv2022.com/p/0jZYkae0kC6c87xHPS0tAA,1743195606/streaming/horror_tv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",День Победы
-https://mhd128.iptv2022.com/p/XOhnrlhlCv33GyW0dNdVFg,1743195606/streaming/den-pobedi/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Сапфир
-https://mhd128.iptv2022.com/p/C8z0qGzsv9KI72CwcCUlvA,1743195606/streaming/sapfir/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кинеко
-https://mhd128.iptv2022.com/p/AweWY9Nf8Tpl5R7C3VgKeA,1743195606/streaming/kineko/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",FilmBox
-https://mhd128.iptv2022.com/p/eJpeXeAjBec0V47FLNhi_w,1743195606/streaming/filmbox/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Любимое кино
-https://mhd128.iptv2022.com/p/dIxD8riKaxl5vYY3gBJoWg,1743195606/streaming/lubimoe_kino/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Еврокино
-https://mhd128.iptv2022.com/p/gzwzDYW2ozEerZ5iNBnHbA,1743195606/streaming/eurokino/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Феникс+ Кино
-https://mhd128.iptv2022.com/p/LtMgHrY6ybqpZpGUic_zPQ,1743195606/streaming/fenixkino/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",TVM Channel
-https://mhd128.iptv2022.com/p/Zsn0QI9xDYyVGbqubeY54A,1743195606/streaming/tvm-tv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Trash
-https://mhd128.iptv2022.com/p/pGoobe-wTDLxCwp4uVfzDw,1743195606/streaming/trash/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Иллюзион+
-https://mhd128.iptv2022.com/p/Zhr4yXRNfbuU0Km4m8DK3w,1743195606/streaming/illuzionplus/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кинопоказ
-https://mhd128.iptv2022.com/p/a0zvDOBPopF-P_EynHQlwQ,1743195606/streaming/kinopokaz/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кинокомедия
-https://mhd128.iptv2022.com/p/bojuBl6rBwwLaeMliVOcNA,1743195606/streaming/kinocomedia/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Русский иллюзион
-https://mhd128.iptv2022.com/p/sfiHrpEax-urywlPpEhu9Q,1743195606/streaming/rusilluzion/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Anime TV
-https://mhd128.iptv2022.com/p/og247Bk913NXeSp4FmIGvA,1743195607/streaming/anime_tv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Дорама
-https://mhd128.iptv2022.com/p/GjdUz7N1vNwjxiBn3nphHw,1743195607/streaming/dorama/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",КиноСат
-https://mhd128.iptv2022.com/p/2QdUWtl-cXc26NyrwsthtQ,1743195607/streaming/kinosat/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Советское кино
-https://mhd128.iptv2022.com/p/JXdVNpcnY52CUMN_3QCafg,1743195607/streaming/sovietmovs/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",О!Кино
-https://mhd128.iptv2022.com/p/aN9S_YvR6Maj4eTmwVX-2g,1743195607/streaming/okino/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Shot TV
-https://mhd128.iptv2022.com/p/lLj5Lol-4_KCL8ioh6lLIw,1743195607/streaming/shottv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Солнце
-https://mhd128.iptv2022.com/p/RNSG8-2JeQKh7H-ag8pjpg,1743195607/streaming/solnce/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мультимания
-https://mhd128.iptv2022.com/p/K32x4t8n3R6ZGk6ubTl0yA,1743195607/streaming/multimania/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Уникум
-https://mhd128.iptv2022.com/p/8RYa9nWdAfjWQ95B-S52pw,1743195607/streaming/detskiy/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СуперГерои
-https://mhd128.iptv2022.com/p/WI0fj0jB3AwrOb1LObU_zA,1743195607/streaming/malish/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Смайлик ТВ
-https://mhd128.iptv2022.com/p/Uzgl6cnp4CohwKKxL7mOUw,1743195607/streaming/smile/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Капитан Фантастика HD
-https://mhd128.iptv2022.com/p/qKWuxsKts5QMts4j96qgFw,1743195607/streaming/gingerhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС Kids
-https://mhd128.iptv2022.com/p/XfJG3oieeJApzgBMjEjuRQ,1743195607/streaming/stskids/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Чижик HD
-https://mhd128.iptv2022.com/p/bLl_WJ52P5i0N77JbJZ4dw,1743195607/streaming/chizhikhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Anime Kids
-https://mhd128.iptv2022.com/p/1SoEqPbRgq0AgHGSofXAog,1743195607/streaming/anime_kids/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",В Гостях у сказки
-https://mhd128.iptv2022.com/p/X4E8VE4RawqxsTwpgtiIMA,1743195607/streaming/skazka/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Рыжий
-https://mhd128.iptv2022.com/p/GjqjfZPkxv6gLXns0T02PQ,1743195607/streaming/ginger-surd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Детский Мир
-https://mhd128.iptv2022.com/p/GkxyVAixZ5CwsufULKkGwg,1743195607/streaming/detmir/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТипТоп
-https://mhd128.iptv2022.com/p/180p1IWtFd_lcETf72A3Tw,1743195607/streaming/tiptop/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Лёва
-https://mhd128.iptv2022.com/p/WWX4u0JHqblitA3AtKPDaQ,1743195607/streaming/levatv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Детское кино
-https://mhd128.iptv2022.com/p/irEimMdl-SiQjo-NVia-hw,1743195607/streaming/det_kino/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Duck TV
-https://mhd128.iptv2022.com/p/_rLs1H1Kygkqu30MhgdIoA,1743195607/streaming/ducktv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Пингвин ЛОЛО
-https://mhd128.iptv2022.com/p/aZaV6mXi0ToYgGP28wvxCA,1743195607/streaming/pingvin/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Сказки Зайки
-https://mhd128.iptv2022.com/p/ygBG0D4YKA6s59RqxboNew,1743195607/streaming/zaj/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Советские мультфильмы
-https://mhd128.iptv2022.com/p/ipY5tT9UH1XJP06zjjnMNw,1743195607/streaming/rusmult/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Авто плюс
-https://mhd128.iptv2022.com/p/yBx0LlDYKWsgCJf5cDbjzQ,1743195607/streaming/avtoplus/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",АВТО24
-https://mhd128.iptv2022.com/p/jEHUZTNAWkuBmkLCwHP8_Q,1743195608/streaming/avto24/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Дикий
-https://mhd128.iptv2022.com/p/B5PtZv_Nk_WAX14nqvMeQg,1743195608/streaming/dikiy/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Драйв
-https://mhd128.iptv2022.com/p/VaN3dp1-WW3zn8cIDWgeXQ,1743195608/streaming/drive/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Оружие
-https://mhd128.iptv2022.com/p/787248sEQMrm3EvJuZzH4g,1743195608/streaming/orujie/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ратник
-https://mhd128.iptv2022.com/p/66P7qoyyWfyURZ22eCglUQ,1743195608/streaming/ratnik/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Арсенал
-https://mhd128.iptv2022.com/p/VEkbWFmLDRHsJYZO0lznAg,1743195608/streaming/multikhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Точка отрыва
-https://mhd128.iptv2022.com/p/4SkmNre9d00-JkfYaRQl3A,1743195608/streaming/tochkaotriva/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Охота и рыбалка
-https://mhd128.iptv2022.com/p/CaPKJg68p5_I1SmMhMw68Q,1743195608/streaming/ohota_i_ribalka/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Дикая охота HD
-https://mhd128.iptv2022.com/p/NCsNCClaLGKy5PtJ_wA2fg,1743195608/streaming/ohotahd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Охотник и Рыболов HD
-https://mhd128.iptv2022.com/p/1Th_SlvESO53fTG1PHnk7Q,1743195608/streaming/ohotnikhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Рыболов
-https://mhd128.iptv2022.com/p/v96qKsiiJIcTqEMPD6jKqA,1743195608/streaming/ohotnik/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Дикая рыбалка HD
-https://mhd128.iptv2022.com/p/QL9_DO3rRldK4AZy75yX6Q,1743195608/streaming/ribalkahd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Диалоги о рыбалке
-https://mhd128.iptv2022.com/p/w2QgVSc_VpYbo0T7EFBhHw,1743195608/streaming/oribalke/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Тномер
-https://mhd128.iptv2022.com/p/6Y6Ev2WDkv7snap_lvezsw,1743195608/streaming/tnomer/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Наша тема
-https://mhd128.iptv2022.com/p/i1zpeJ4-ryXiP7-SKg0uYA,1743195608/streaming/mytheme/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мужской
-https://mhd128.iptv2022.com/p/fNgUUFVfIbmQKL7MzWx1ew,1743195608/streaming/male/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Joy cook
-https://mhd128.iptv2022.com/p/T1rYKMAbM6v-jBfa1c2rqQ,1743195608/streaming/joycook/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Еда
-https://mhd128.iptv2022.com/p/1DDZW4tJz47-sC0K-CPbCw,1743195608/streaming/eda/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Food Time
-https://mhd128.iptv2022.com/p/rTx9QRpVEhvkMH4RO__fxg,1743195608/streaming/edahd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кухня ТВ
-https://mhd128.iptv2022.com/p/Bl5GVFdGt9H2DyYigbcJyQ,1743195608/streaming/kuhnya/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый Вегетарианский
-https://mhd128.iptv2022.com/p/g4pADHPndYFaeDSsajBEeQ,1743195608/streaming/firstvegan/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Здоровье
-https://mhd128.iptv2022.com/p/ukcw91O7_aG4UNF4goGnPg,1743195608/streaming/zdrav/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Здоровое ТВ
-https://mhd128.iptv2022.com/p/fhU0eZ4kfvbpaRfKAc1-UQ,1743195608/streaming/zdorovoe/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Живи Активно
-https://mhd128.iptv2022.com/p/yjDXIkqrrqnkHfBTfC_p-g,1743195608/streaming/zhivi_aktivno/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ю
-https://mhd128.iptv2022.com/p/YdqVyPEJ8GC9invWXXM5oA,1743195608/streaming/channelu/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Усадьба
-https://mhd128.iptv2022.com/p/nPcMJzhN6qxV_E7rOmH5qA,1743195608/streaming/usadba/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Конный Мир
-https://mhd128.iptv2022.com/p/WureHP0MvsIGzW4kKG2b-A,1743195608/streaming/konniy/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Живи!
-https://mhd128.iptv2022.com/p/VjRFFoX0ul8R2PS6AnA6Uw,1743195608/streaming/jivi/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Тонус ТВ
-https://mhd128.iptv2022.com/p/wYnYoqfVE099S3aGvuogqA,1743195608/streaming/tonus/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Women's Magazine
-https://mhd128.iptv2022.com/p/NeYkKAPD1fWNOEyuwCyZHQ,1743195608/streaming/womens_magazine/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Fashion TV
-https://mhd128.iptv2022.com/p/5eysVQ_jqWjgviQAUpiQXg,1743195608/streaming/fashion/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",World Fashion Channel HD
-https://mhd128.iptv2022.com/p/VUf46v8AWsdVfEAjKPDZCg,1743195609/streaming/world_fashion/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТДК
-https://mhd128.iptv2022.com/p/llMbLvOWsY7YeGRJ7yt3XQ,1743195609/streaming/tdk/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Союз
-https://mhd128.iptv2022.com/p/eceW7gGJMEInOrsR-Gtg3g,1743195609/streaming/souz/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",МузСоюз
-https://mhd128.iptv2022.com/p/dQSkSYqHBe3pa0FjL4g2Zw,1743195609/streaming/muzsouz/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Три Ангела
-https://mhd128.iptv2022.com/p/laMhapE7hLQfNMk4gJlr5Q,1743195609/streaming/3angel/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Радость моя
-https://mhd128.iptv2022.com/p/f-GIQNep8KRpTuuNp6flWA,1743195609/streaming/radost/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТБН
-https://mhd128.iptv2022.com/p/KDIOLKpAfKguKFC5hCD33g,1743195609/streaming/tbn/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",TBN Baltia
-https://mhd128.iptv2022.com/p/3S5AP1asPBzMuK7oRHen1Q,1743195609/streaming/tbn_baltic/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Надежда
-https://mhd128.iptv2022.com/p/HxZk4E5PuSxdsrMeVuCNDw,1743195609/streaming/nadejda/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Перпетуум Мобиле
-https://mhd128.iptv2022.com/p/avFpoPPeUaRWAXKzenIGYw,1743195609/streaming/pmobile/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",The Explorers
-https://mhd128.iptv2022.com/p/ftQUeei3s8Jy3hwFBLVdYA,1743195609/streaming/explorers/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Терра Инкогнита
-https://mhd128.iptv2022.com/p/vFgYx3E18Xxe8d14-b_O_Q,1743195609/streaming/terra/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Неизвестная планета
-https://mhd128.iptv2022.com/p/4RT32RrZUCFbuNOSmmyXKQ,1743195609/streaming/np/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Живая природа
-https://mhd128.iptv2022.com/p/2mCsVw0IFnDyFwbV5olCuA,1743195609/streaming/livenature/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Глазами туриста
-https://mhd128.iptv2022.com/p/qyu_D8M8o7cxDTPvABuROA,1743195609/streaming/tourist_eyes/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Тайны Галактики
-https://mhd128.iptv2022.com/p/DP4f_5to5vnicNoDzfRY8g,1743195609/streaming/taina-galaxy/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Загородная Жизнь
-https://mhd128.iptv2022.com/p/JMThcGZYPCAiF2UXbPdGhA,1743195609/streaming/zagorod/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Insight TV HD
-https://mhd128.iptv2022.com/p/PWF017xBzdtpOoByt7F21A,1743195609/streaming/insight/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",RTG
-https://mhd128.iptv2022.com/p/VOgIOWL6zBbhdDWTL_W1uw,1743195609/streaming/rtg/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",RTG HD
-https://mhd128.iptv2022.com/p/sZbzJLi39ud5w3NOzxjAvA,1743195609/streaming/rtghd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Travel+Adventure HD
-https://mhd128.iptv2022.com/p/C5hrFBN9wb-LHJzqDAwlpw,1743195609/streaming/travelhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Домашние животные
-https://mhd128.iptv2022.com/p/spXCJjWY0SGjiMMKJlYyfA,1743195609/streaming/homejivotnie/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Психология 21
-https://mhd128.iptv2022.com/p/2n0a64wNX2vFmLuIANnxcA,1743195609/streaming/psihologia/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Zooпарк
-https://mhd128.iptv2022.com/p/x95mkSiqAym2TGfjiJcLSw,1743195609/streaming/zoopark/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Большая Азия
-https://mhd128.iptv2022.com/p/HGjHMVLYaXKcbwjPOauVBw,1743195609/streaming/bigasia/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",UNIVER TV
-https://mhd128.iptv2022.com/p/z0HTAExSB-lLcqCIM3q38Q,1743195609/streaming/univertv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Travelxp
-https://mhd128.iptv2022.com/p/QfFan0tLXriMD70WeTrsFw,1743195609/streaming/travelxp/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Big Planet
-https://mhd128.iptv2022.com/p/dhxUje73IBjOyHgkBbx-8w,1743195609/streaming/big_planet/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",#КтоКуда
-https://mhd128.iptv2022.com/p/nXbHc-U3yBQhsBe7eAPe7g,1743195609/streaming/hobbies/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Приключения HD
-https://mhd128.iptv2022.com/p/oSVR8lgXNksRNb-siStVUA,1743195609/streaming/adventurehd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый космический HD
-https://mhd128.iptv2022.com/p/3iiNVfkfv1TrkIw-BFmIhA,1743195610/streaming/eurekahd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Телепутешествия
-https://mhd128.iptv2022.com/p/vOkErg6uS5zmiux-2GwunQ,1743195610/streaming/adventure/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Зоо ТВ
-https://mhd128.iptv2022.com/p/7BMJyGioy4LIiHImAvzwLg,1743195610/streaming/zoo/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Пес и Ко
-https://mhd128.iptv2022.com/p/r56KCt_ulTAH5CTHB-00gg,1743195610/streaming/pesiko/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",В мире животных HD
-https://mhd128.iptv2022.com/p/ADxHHOwnt3nqQlA-C0ob4g,1743195610/streaming/animalshd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Министерство Идей
-https://mhd128.iptv2022.com/p/Te92hdeFLNgNArcq5Une9A,1743195610/streaming/minidei/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Нано
-https://mhd128.iptv2022.com/p/EfiSahW-xeSJaPRYXj4Ubg,1743195610/streaming/nano/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Вопросы и ответы
-https://mhd128.iptv2022.com/p/IpQIQNq81hKuQsfzLxuuqw,1743195610/streaming/voprosi-otveti/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кто есть кто
-https://mhd128.iptv2022.com/p/dmVc_SMxKk2qSigrWg3IzA,1743195610/streaming/whoiswho/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мособр ТВ (Москва)
-https://mhd128.iptv2022.com/p/ByS9-j4jU0fL-cr4EOa70A,1743195610/streaming/mosobrtv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ЕГЭ
-https://mhd128.iptv2022.com/p/N3UsdfKHbRxysEcQUyz2zw,1743195610/streaming/ege/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",2x2
-https://mhd128.iptv2022.com/p/MEHWo7iS3D-XrPSY94dOJg,1743195610/streaming/2x2/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ЧЕ!
-https://mhd128.iptv2022.com/p/baoxSzb3p6vmRf605WCkPA,1743195610/streaming/cheott/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ4
-https://mhd128.iptv2022.com/p/ttWwFkbr74qGex7N7ML5hA,1743195610/streaming/tnt4ott/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Калейдоскоп ТВ
-https://mhd128.iptv2022.com/p/RdqKuD1ZlDpr0HiR7W4xHg,1743195610/streaming/kaleidoskop/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС Love
-https://mhd128.iptv2022.com/p/jCemy5gYDpyi745eE4adCA,1743195610/streaming/stsloveott/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Анекдот ТВ
-https://mhd128.iptv2022.com/p/kvyqxz3bhrJHiPSmiL-3aA,1743195610/streaming/anekdot/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ностальгия
-https://mhd128.iptv2022.com/p/0N_tKanxQvKkImwLo7Z_9Q,1743195610/streaming/nostalgiya/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",TV BRICS
-https://mhd128.iptv2022.com/p/IYnJ_i74NwJep3Z2fdqZ4g,1743195610/streaming/briks/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Зал суда
-https://mhd128.iptv2022.com/p/3l1u2rNiKqVbFs9euCC3Qg,1743195610/streaming/zal_suda/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Gags Network
-https://mhd128.iptv2022.com/p/XHc3qd4FBC952xhe98PYDg,1743195610/streaming/gagsnetwork/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Успех
-https://mhd128.iptv2022.com/p/KwG6i4E96OI2ZjtKcfKYyw,1743195610/streaming/uspeh/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",LUXURY
-https://mhd128.iptv2022.com/p/d9oF-3ppdWhGkj0XQ9dycw,1743195610/streaming/luxury/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ Стиль
-https://mhd128.iptv2022.com/p/IMzpoHR0Z83pWtHX2MCcaQ,1743195610/streaming/ntvstyle/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",НТВ право
-https://mhd128.iptv2022.com/p/ibL2kKMGcsWfbsZ0PAlppA,1743195610/streaming/ntvpravo/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",360
-https://mhd128.iptv2022.com/p/C4I8shOn_QVvEK2xlDXsjA,1743195610/streaming/360sd/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",РЖД
-https://mhd128.iptv2022.com/p/i1PWYKwx4jcuwsmviR6Lvw,1743195610/streaming/rjd/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ретро ТВ
-https://mhd128.iptv2022.com/p/hu6djdsctp_a7Ce0czn_Nw,1743195610/streaming/retro/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",8 Канал
-https://mhd128.iptv2022.com/p/21V4Zbqd7jHH3edVk1Sbbw,1743195610/streaming/8kanal/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Точка ТВ
-https://mhd128.iptv2022.com/p/ZgGgjvjNNtFES8GXWmC8tA,1743195611/streaming/tochka/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",E TV
-https://mhd128.iptv2022.com/p/VlBqmrZejsMALZcm_OBR7w,1743195611/streaming/etv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Global Star TV
-https://mhd128.iptv2022.com/p/Fzo1nvLFIYYuJT8o_9_uvg,1743195611/streaming/global_star/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ ПРНК
-https://mhd128.iptv2022.com/p/WhgVaLVlf3cZ_EF-ec_9rg,1743195611/streaming/1pnk/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Центральное телевидение
-https://mhd128.iptv2022.com/p/-jathCoVe1XWyexhS2XPCw,1743195611/streaming/centrtv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Загородный
-https://mhd128.iptv2022.com/p/rtcWd-afZ-mE8d0iQdsJUA,1743195611/streaming/country/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ocean TV
-https://mhd128.iptv2022.com/p/3Sd7LGTc3U5wu9CEObUbJQ,1743195611/streaming/oceantv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Театр
-https://mhd128.iptv2022.com/p/60wlMKr_V2X15y72Fwf6Ug,1743195611/streaming/theater/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Страна
-https://mhd128.iptv2022.com/p/cUWtPm5XSXPpKbU9QNw7XA,1743195611/streaming/nashsport/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Игра
-https://mhd128.iptv2022.com/p/-V7oYvw4rEZUdF1DJc0VAg,1743195611/streaming/match_igra/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Арена
-https://mhd128.iptv2022.com/p/mfwibcjFC1swHLyyZohnng,1743195611/streaming/match_arena/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Боец
-https://mhd128.iptv2022.com/p/uA0J3XG1K31wc-v_bH0SGg,1743195611/streaming/boectv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Футбол 1 HD
-https://mhd128.iptv2022.com/p/8w62XiPhoRqvos83sAYQaQ,1743195611/streaming/footbal1hd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Футбол 2 HD
-https://mhd128.iptv2022.com/p/sK2AhyB8HCDfGnIAnsAmvw,1743195611/streaming/footbal2hd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Футбол 3 HD
-https://mhd128.iptv2022.com/p/u3jypN6VgyG8HyaQdmTItA,1743195611/streaming/footbal3hd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Премьер HD
-https://mhd128.iptv2022.com/p/mWIb-e4L52MfVDiwjoqGnw,1743195611/streaming/match_premyerhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Матч! Премьер
-https://mhd128.iptv2022.com/p/9H5V9Wg6Hx1b0A8RgO8MDQ,1743195611/streaming/match_premyer/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Хоккей ТВ
-https://mhd128.iptv2022.com/p/gqWHoX1UO6_3jPh7GWMOIg,1743195611/streaming/hokkeyniy/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ Спорт
-https://mhd128.iptv2022.com/p/qhv7DhY0ebvuKq_OSm0Fxg,1743195611/streaming/sportivniyhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мяч
-https://mhd128.iptv2022.com/p/P8dXHWW_Aiv14o2blfYv8A,1743195611/streaming/footbolniyhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",KHL Prime
-https://mhd128.iptv2022.com/p/uQV1ohj8KY1YmzKBvsqZUw,1743195611/streaming/khlhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",KHL
-https://mhd128.iptv2022.com/p/J3cxYKLXMP71O07yeoXJRQ,1743195611/streaming/khltv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Моторспорт ТВ
-https://mhd128.iptv2022.com/p/FOocs_V_4QgCKnHrK-hBNg,1743195611/streaming/motosport/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Бокс ТВ
-https://mhd128.iptv2022.com/p/5Kv_1XVeI3KPlk3PCOzK0w,1743195611/streaming/bokstv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Старт
-https://mhd128.iptv2022.com/p/7UtvMw5weHuiPMqhte3uQQ,1743195611/streaming/start/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",M-1 Global
-https://mhd128.iptv2022.com/p/hdtZFT9TgdSuoVYnLSNAjg,1743195611/streaming/m1global/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Старт Триумф
-https://mhd128.iptv2022.com/p/w3Hoy-1tkSxFdIk0jKLccg,1743195611/streaming/start-triumf/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",FightBox
-https://mhd128.iptv2022.com/p/YMld6h2PGUK_9PdhccTmxQ,1743195611/streaming/fightbox/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Известия
-https://mhd128.iptv2022.com/p/PJzLA5Fny6b-vplRFXxSyA,1743195611/streaming/izvestia/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",360 Новости
-https://mhd128.iptv2022.com/p/q-NSfbJFkdzY8v_Ru8BfHA,1743195611/streaming/360news/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",RTД HD
-https://mhd128.iptv2022.com/p/iEtYk50EY8Acc5EQAAIXDA,1743195611/streaming/rtdhd/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СОЛОВЬЁВLIVE
-https://mhd128.iptv2022.com/p/-jxKj9xntnJrfVrNLgSttQ,1743195612/streaming/solovyevlive/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Russia Today
-https://mhd128.iptv2022.com/p/QKHkhMUhA1bqG98O8n4bcg,1743195612/streaming/rt/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",МИР-24
-https://mhd128.iptv2022.com/p/X5m0UDztTbxy69cPY-z4uw,1743195612/streaming/mir24/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Вместе-РФ
-https://mhd128.iptv2022.com/p/Zi13br4clb5vptRlQMa_FA,1743195612/streaming/vmeste-rf/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",РБК
-https://mhd128.iptv2022.com/p/23eWXooWV3BjBYH_rAMQUA,1743195612/streaming/rbk/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Дума ТВ
-https://mhd128.iptv2022.com/p/S73-pB_y6B_UHBtTYLUZ5g,1743195612/streaming/dumatv/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Красная линия
-https://mhd128.iptv2022.com/p/BZlMCV5k85OiwG76Td2jrQ,1743195612/streaming/redline/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ЛДПР ТВ
-https://mhd128.iptv2022.com/p/7dCv1zuLlm4a9SYhC12cpg,1743195612/streaming/ldprlive/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ПроДвижение
-https://mhd128.iptv2022.com/p/lXbJ6UAowaK4_SPoj1kDAA,1743195612/streaming/prodvijenie/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",CGTN Русский
-https://mhd128.iptv2022.com/p/hHTJQpgjOZv_N4Y0j3OmsQ,1743195612/streaming/cgtn-rus/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ПРО БИЗНЕС
-https://mhd128.iptv2022.com/p/WmzCwHBJhJTzjFBST0QACg,1743195612/streaming/probusiness/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",RU.TV
-https://mhd128.iptv2022.com/p/zzknPqHZvQbhHKvRQXppdA,1743195612/streaming/rutvnn/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Bridge Deluxe HD
-https://mhd128.iptv2022.com/p/hgHQ7Gcm-KAQa2JGMAI8MQ,1743195612/streaming/br_delux/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Bridge TV
-https://mhd128.iptv2022.com/p/xCQGgfE7hwwFEK5DK-DxLw,1743195612/streaming/bridgetv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE ШЛЯГЕР
-https://mhd128.iptv2022.com/p/jZQ8EJiJNCjnA-sWYdA1bw,1743195612/streaming/br_shlyager/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE HITS
-https://mhd128.iptv2022.com/p/mHb4Kk9kyeNZyoUUHB7_Fg,1743195612/streaming/br_dance/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE РУССКИЙ ХИТ
-https://mhd128.iptv2022.com/p/Qd2dIy0WR04aGLdk8dUt0Q,1743195612/streaming/br_rushit/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE CLASSIC
-https://mhd128.iptv2022.com/p/nT_VAlIooqX2v--mHC6gPg,1743195612/streaming/br_classic/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE ROCK
-https://mhd128.iptv2022.com/p/Nh-MXcc95GFar0PbsxNN2w,1743195612/streaming/br_rock/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ Music
-https://mhd128.iptv2022.com/p/o7K4T4nex0m5zysKitlnPQ,1743195612/streaming/tntmusic/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Europa Plus TV
-https://mhd128.iptv2022.com/p/JyGIBhN1QbTlWqK-uuhQpQ,1743195612/streaming/evropaplus/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",RUSSIAN MUSIC BOX
-https://mhd128.iptv2022.com/p/1RgQWYEWuxMmD5lnnePEFQ,1743195612/streaming/musicbox/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Жара
-https://mhd128.iptv2022.com/p/yiuCjYu4elk3qMhrnn2buQ,1743195612/streaming/myhouse/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Смотри Радио
-https://mhd128.iptv2022.com/p/3GgSnFrN3y9pRsOeIbhHKQ,1743195612/streaming/radio-orsk/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Muzzon
-https://mhd128.iptv2022.com/p/Ti87XgEAgZ3A8YN-nUPUJA,1743195612/streaming/muzzone/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",SONGTV Russia
-https://mhd128.iptv2022.com/p/iMDil82nJS2X_nHD29y5OA,1743195612/streaming/songtvru/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",MIXM
-https://mhd128.iptv2022.com/p/TIzu5e2PBj8ANEz3t93IjA,1743195613/streaming/muz_play/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Телеканал народной музыки
-https://mhd128.iptv2022.com/p/QCKOyWcmmMBB9F6KhrKjow,1743195613/streaming/folk_music/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Шансон ТВ
-https://mhd128.iptv2022.com/p/dx4neESPjvHv46Hln-74FQ,1743195613/streaming/shanson/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",AIVA
-https://mhd128.iptv2022.com/p/MiX4beVAHAoLfILSfgtbAQ,1743195620/streaming/aiva_tv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",1HD Music
-https://mhd128.iptv2022.com/p/HSQ04W-yQnD2Bvfjqzm6Rg,1743195620/streaming/1hd_music/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Футбол
-https://mhd128.iptv2022.com/p/Me2aaS_Ikzk4Z8HTrE1TQQ,1743195620/streaming/footbal/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",КВН
-https://mhd128.iptv2022.com/p/fjCoaUUmOBIg0q_3OCvuIg,1743195620/streaming/kvn/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Quadro
-https://mhd128.iptv2022.com/p/_s1B0mJQjd6otugZWZ71aw,1743195620/streaming/quadrohd/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ-21
-https://mhd128.iptv2022.com/p/27X1IzHRk5l5acELg-Ei8Q,1743195620/streaming/tv_xxi/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Неизвестная Россия
-https://mhd128.iptv2022.com/p/2QK8ts6P5mvFZSmqilopaA,1743195620/streaming/unknown_russia/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE Фрэш
-https://mhd128.iptv2022.com/p/QWxxyEOpkJcCwjnz5HOrTQ,1743195620/streaming/br_fresh/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Live Music Channel
-https://mhd128.iptv2022.com/p/zmwAG56JmqJXpsR0AsCGiA,1743195620/streaming/livemusicchannal/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Советская киноклассика
-https://mhd128.iptv2022.com/p/SwCsC477fGL0B7Q4oJsSRQ,1743195620/streaming/sovet_classic/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",START Air
-https://mhd128.iptv2022.com/p/3N68lAcMlgkPN-yeP-gjOQ,1743195620/streaming/start_air/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ЭХ!
-https://mhd128.iptv2022.com/p/3aJISlU9SUSZf46S8Ng4VQ,1743195620/streaming/eh_tv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Плюс/Минус 16
-https://mhd128.iptv2022.com/p/5EaOJUwPtaeEy1qbvMhbfA,1743195620/streaming/russian_ship/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",BRIDGE ЭТНО
-https://mhd128.iptv2022.com/p/YjsGb2-Syz4VjWy7_0dRIA,1743195620/streaming/bridge_etno/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ОНТ
-https://mhd128.iptv2022.com/p/amthEWCHMZupqOHi8uylNA,1743195620/streaming/ont_by/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Волейбол
-https://mhd128.iptv2022.com/p/3hT1ixhcDmC2l0Kdi5OAyQ,1743195621/streaming/volleyball/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мир сериала
-https://mhd128.iptv2022.com/p/-N-IS13CjQfTazO4xxNKFg,1743195621/streaming/mir_seriala/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кино и жизнь
-https://mhd128.iptv2022.com/p/nycR52O5z6EhvNDO1OaRvw,1743195621/streaming/kino_live/324/1/tracks-v5a1/mono.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Мы
-https://mhd128.iptv2022.com/p/UIHGHZHebt1sj1uGpPOnNg,1743195621/streaming/we_tv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Аппетитный
-https://mhd128.iptv2022.com/p/fc7k98cOBAKzCyuv9Pi18w,1743195621/streaming/appetitniy/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Конгресс ТВ
-https://mhd128.iptv2022.com/p/kwaVAIVCFZxSTuBQuEw2ug,1743195621/streaming/kongres_tv/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Top secret
-https://mhd128.iptv2022.com/p/MV5YTk571KUAxrtBHfep1g,1743195621/streaming/top-secret/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Galaxy
-https://mhd128.iptv2022.com/p/QgECvt1PSdIOyM9ZQbj2Eg,1743195621/streaming/taina-galaxy-cp/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",News Front TV
-https://mhd128.iptv2022.com/p/k4WTxju9JaJfo5ryu3pVQA,1743195621/streaming/news-front/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Госфильмофонд. Машина времени
-https://mhd128.iptv2022.com/p/n7SXQ2OFVEvdHCVkDoDFCg,1743195621/streaming/car_is_vermen/324/1/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Сила
-https://mhd128.iptv2022.com/p/aXHDeIrB1MiJrjeodtHmsA,1743195621/streaming/sila/324/1/tracks-v5a1/mono.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Song TV Russia
 http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Music Box Russia
@@ -2257,8 +1657,6 @@ http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJI
 http://hls.peers.tv/streaming/smayliktv/126/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
 #EXTINF:-1  tvg-id="NashaTema.ru@SD" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="🛡️ Резервные каналы",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
-#EXTINF:-1  tvg-id="NST.ru@SD" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="🛡️ Резервные каналы",NST (576p)
-https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1  tvg-id="NTVLaw.ru@SD" tvg-logo="https://i.imgur.com/3ChnWGg.png" group-title="🛡️ Резервные каналы",NTV Law (576p)
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1  tvg-id="NTVSledstviyeveli.ru@SD" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" group-title="🛡️ Резервные каналы",NTV Sledstviye veli (1080p) [Geo-blocked]
@@ -2298,9 +1696,543 @@ https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772a
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 #EXTINF:-1  tvg-id="Vkus.ru@SD" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" group-title="🛡️ Резервные каналы",Vkus (576p)
 http://178.134.1.158:8081/vkus/index.m3u8
-#EXTINF:-1  tvg-id="3ABNRussia.ru@SD" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="☦️Религиозные",3ABN Russia (720p)
-https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:-1  tvg-id="HopeChannelRussia.ru@SD" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="☦️Религиозные",Hope Channel Russia (720p)
-https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1  tvg-id="Soyuz.ru@SD" tvg-logo="https://i.imgur.com/w3OewHc.png" group-title="☦️Религиозные",Soyuz (576p)
-https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 group-title="Rutube (VPN)",Rutube TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=ds10wFwNyBXixrHN9KhL8Q&e=2097153895&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Первый канал HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",НТВ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=4DFTZV8DjhryG7Jr3CJ2eQ&e=2097153896&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТНТ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=uBoYI7flaJ8ZBN9cpXRGSQ&e=2097153896&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТНТ4 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=VcJKGYOo39BRdno8cjIFqA&e=2097153898&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Москва-24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=ysXhIE6sLXBt9IuFNPIDpA&e=2097153898&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Россия К
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=wR3NFKvv6LfiBdtX8ff84A&e=2097153899&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Пятница HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",СТС Love
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29aA4KNn1aV6d_vJSvKt7Q&e=2097153902&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТВ3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",2x2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=AxHvs_RRTLemu-QdtzF8wA&e=2097153905&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Суббота!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=MpYX97VozE8EiMrTtAeWMA&e=2097153909&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ю
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=-P53wbwsAz5SskLSuOb-kQ&e=2097153910&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Нано ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Большая азия
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=RmI8oVByTTxcF8I6RpTmbg&e=2097153913&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Вдох
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=dV7ccwVImlxgLCXszNcgeQ&e=2097153914&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Охотник и рыболов
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=W98bfGsj1pp24NRALKFecA&e=2097153915&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Документалки и шоу
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=OwZ-lYGYcHcU8oCwncVo5Q&e=2097153915&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Animal Planet
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=pSHaW2s0c2lYm7wmTOarfg&e=2097153916&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Discovery Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=Ak3rIiIVlSHaUH4bee2S6Q&e=2097153917&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Travel Channel HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=hhe8EpneBXs-jmvyU5dQ4g&e=2097153918&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Investigation Discovery
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=T0XyRgilItZBhZpB0KW6kA&e=2097153918&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",National Geographic
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=Zy7sCahamWTHj_7NiT_yhw&e=2097153919&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",TLC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=tPGny9qFU3HWXKRfGDjDjQ&e=2097153921&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Первый библиотечный
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=JiIoZR5idtWfzznYbGYbIg&e=2097153922&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Загородный International
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=Hl5EncaD22bY9SXwottEyQ&e=2097153926&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Тайна
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=rYn6USDE1NScSIDr5wiKxg&e=2097153928&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Киножелезо
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=Cb9_KHg12ZUh8jBy2h1OQw&e=2097153929&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Кинолаффка
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=BE9Fwv101oBi68JeAGxHNQ&e=2097153933&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Кино и Жизнь
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=LCumB4dyn7pxDoroKDBZcg&e=2097153934&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Fox
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=OutWZIHmcfyt-AYAb-H1Jg&e=2097153936&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Fox Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=3q9WFYwZQYkIeAiM2DhkVg&e=2097153937&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мелодрамы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=Rh0LgWfBoYQ5_TcdFyiTSw&e=2097153941&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Дорамы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=dE6lihkPfQpNRcwiTWkc2w&e=2097153943&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Фэнтези фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=24HJqLd8TmHViRofChUX-Q&e=2097153945&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Триллеры фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=lNXzq8NNih8hiivjWBW0_Q&e=2097153946&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ужасы фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=TgFwM1vMDEvhEhuyvSHXjw&e=2097153947&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Криминальные фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=L-t6TmKuw_awLRR4IQ-T2w&e=2097153947&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Фантастические фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=nDjF6f0AdoqAG1nh8n1UxA&e=2097153948&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Экшн фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=cfbFGgpHBRQWdcdSWahcMA&e=2097153949&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Комедийные фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=U8ucwOJ_sSnXrYg9REjwiw&e=2097153950&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Приключенческие фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=ZBrJpid7eNoDBc2cFpR_Rg&e=2097153951&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Индийские фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=dLSX8Ryznn-BqFgYz0z3gg&e=2097153951&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Турецкие фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=ZEx1mpL9_74Z9j6x3lcFYw&e=2097153952&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Латиноамериканские фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=e8pEMiwKdWkCicng8XXPgw&e=2097153952&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Детективы каждый день
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=9zgn_TuM5zbbPID2ISYPrg&e=2097153954&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Фильмач
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=3QnkJD5EMDqy_Jbjplivog&e=2097153954&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Apple TV+Action Time
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=_Whop79vwmieDS4VsrU4-w&e=2097153955&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Драматические фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=9mIpVqJ0k9101bobEMZY4w&e=2097153955&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Epic Media Love
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=WPDwsDb_FpzTC2CLgoT69w&e=2097153956&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Epic Media Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=ZjZddAzhD84-tMvYHWUF6g&e=2097153956&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Amazon Prime Video mans' club
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=nwBGYtJjCd4erNVtKLdj_A&e=2097153957&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Звездные войны
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=8K2sBdBYgzdopAen6lsEwg&e=2097153957&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Гарри Поттер
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=Z4M2Hx5XKsVWyklAeGpKPw&e=2097153958&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Властелин колец
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=paLeglc-uMCFTWB6vgp7LA&e=2097153958&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Marvel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=JclfYs_g0H3Pboewbd3UKg&e=2097153959&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Вселенная DC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=k5nLowiaciPOhkhPP6wkCA&e=2097153959&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Твой кинотеатр
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=_lnOVycCK96pAJXb7e_ZrA&e=2097153960&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",World Fashion Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=VDC8yVNFx8Tvi7ECDmpgfw&e=2097153960&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",HHQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=cKh8qg4KE_GvIkurL3boOA&e=2097153961&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ОТС HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=cePIglHxLZWkOXOXQIxTKw&e=2097153963&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Союзный
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=0fI5vM7HC90z8Lwlb8_P_g&e=2097153964&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Сургут 86 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=3IXLv_jmuTMfrwaXl37W1w&e=2097153965&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Сургут 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=omZdqkyNLg3I5oOrKNpgcQ&e=2097153966&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Барс
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=LIpdUVEL84CQS3qNShBFNg&e=2097153967&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ЮУРГУ-ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=75FNdSkX6I06CEBydPuCOQ&e=2097153967&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Югра
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=ry__TjbZ8kvTmwy-m89d_w&e=2097153968&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Крым 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=XZ-Psc_v2T30xOdfyqgvlA&e=2097153969&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Липецкое время
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=cV0qH1exD8fKTSPgeX0Byg&e=2097153969&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Первоуральск ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=CMf7x_8c7MmfqCwwua7MUg&e=2097153970&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Лен ТВ 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=res7wDEJZ7by0iVGA9q2GA&e=2097153971&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",4 канал (Екатеринбург)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=xAwTcLrXWzsB2DLx62z2aw&e=2097153971&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",РГВК Дагестан
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=lw52YmDr1fbPiYeLVeRfGw&e=2097153972&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Таврия
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=siT32JJYCdFIFUxQW8yOSA&e=2097153976&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",41 Регион
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=N6fG4mIJm5ER3vH4mUYOXg&e=2097153977&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Вся Уфа
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=EPhV-gSRexusVK-wLwc62w&e=2097153977&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=uTaNx68e_8QplDJRMBUI0w&e=2097153978&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ника ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=L_8nAqZbOXSW-wL_t30mjg&e=2097153979&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Среда
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=wwz1gZu4T_dGXkL5od-FyQ&e=2097153981&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",UTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=YBIs6Z6Imtl8C_dVBpVAvw&e=2097153982&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Звезда
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=ku2tw2RocPuwp9SXMc1X2w&e=2097153983&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Сангат
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=A1f8baW_xdG2mrYTRE65RQ&e=2097153983&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Волга
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=GtR3J5G77ooCnP4-mjtcfw&e=2097153984&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ЛТВ (Люберцы)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=3domZNjzvPevdKUe0mK6BQ&e=2097153986&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Канал 78
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=B2TThNp5XAsNx4i7ieUQpA&e=2097153987&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Волга 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=DWbNIJwxG-SUNpUKSypMJw&e=2097153989&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Башкортостан 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=9PwLV4r4L_viZ7_CJkbdCg&e=2097153990&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Абакан 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=4SyRDkYsK3ezR32xP036oQ&e=2097153992&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Саратов 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=zH0vIbjeaCZFEkjVYVaPsQ&e=2097153994&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Липецк 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=t0yvkC_1GhpwhlsbDyotvA&e=2097153995&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ариг Ус 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=ILpPQ3_IrTHALuOpjnqhdg&e=2097153996&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ДОН 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=hptiD3zHyM8jioXnU8QF8g&e=2097153996&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",АРИС 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=B7rf9O1lg9v71FYW47YlZg&e=2097153999&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ВЕТТА 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=dIJsrQgr6HVLikHccuIJ0A&e=2097154000&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мир 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=fnBa4EFZDlqaBw0mRgeWMw&e=2097154001&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мир
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=p-HnQLhPG1fq5Qlg5jU7Aw&e=2097154003&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Губерния 33
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=PrM9luRekOw3_0mGMpYviA&e=2097154005&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Рифей-ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=oSYDlXUpwQCf_E-5VW12fQ&e=2097154005&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТМК
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=csP23GRlvUc586wLz3PNMg&e=2097154007&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мой мир
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=EPae4w8tqUXzKWxvdAo3xQ&e=2097154009&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",КРИК-ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=IDNhmvQ5_lbTnkUuTInIjQ&e=2097154010&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Своё ТВ Ставрополь
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=ELmjZR8tSkem0rxkc4dRlg&e=2097154011&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Вместе-РФ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=gjie19Bqu4-it6G6xNUX8A&e=2097154012&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Продвижение
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=jiZBdWJSh1y6itrB-47lgw&e=2097154013&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Импульс Севера
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=Sb8djnVCbGK_5AUBr0pLLA&e=2097154014&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Самотлор (Нижневартовск)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=dhR472NdZamdCRWjOwmLMQ&e=2097154015&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",НТС (Иркутск)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=2uGO-h8QicFGWAYNoU4C2A&e=2097154016&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Евразия
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=S-M8fnyELCwCsA6nVFiqfA&e=2097154017&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ННТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=DmSgd9Sz1Iws6lVzA7EHgw&e=2097154018&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",МТВ Волгоград
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=TlNFxXs75_UsjuKWRTwElw&e=2097154019&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Енисей +4 (Орион)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=WOwfxAhmap-wYfItMtyJZg&e=2097154019&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",БСТ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=ofbLsk-PNtzRv9jvOT7fUA&e=2097154020&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Юрган
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=LhVfnD4v9r_ke7uTcGPt-g&e=2097154021&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Царьград
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=5KgRCzm4z20Sw-Qi-foAvw&e=2097154021&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Омск ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=a0kcbxxbi-BW5B1PmC4zog&e=2097154022&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТБВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=ho27PIu4LD_k9GyU5tgFiQ&e=2097154022&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мир Белогорья
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=AhvRUlGt8INpO0E4OVCz5w&e=2097154023&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ямал-Регион
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=j8L8v2nKzaiYhtJCSqtx0Q&e=2097154024&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",БТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=60usUSKEuzXlioXRffth7A&e=2097154025&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Магас
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=TkEv2FreyNFc-uAeFaZLxQ&e=2097154025&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Первый Ярославский
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=X2qX5bRjiBTsPJL1QhUxcw&e=2097154026&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ОТР
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=lc24TpqCVcrluJPso27riw&e=2097154027&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Истоки Орёл
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=7nb4A2Pv8yhZvieBM8SpKg&e=2097154027&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",360
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=oe6oFXpOtwEqodzZbNvTPA&e=2097154029&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",АСТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=lkFC23gPrvnr00je2ByChw&e=2097154032&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",10 канал
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=ycgIuFmyhndu2T1w45NWmw&e=2097154032&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Канал 12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=QWeX5At_5ScVJdNcBfmBfQ&e=2097154034&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Спас
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=gHqp4Lq-XqCaETFxrYkO6A&e=2097154035&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Наше Аниме
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=E9og0vMPWIczfJgvAnd7Og&e=2097154036&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Рика и Морти
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=8suo18qs4RoCNNNxTeJizQ&e=2097154037&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Анимач
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=b1rV-UX_jIK3OajjFxzQ3A&e=2097154037&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ретро аниме
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=RVf68GVHvWya4Vw17tSO_A&e=2097154038&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультимейшин
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=6M53yLs3Dpi6kcaPzioVgA&e=2097154039&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультач
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=G5D9015o7Nc6KEDZOq1EtQ&e=2097154039&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Радость моя
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=T0ElrqEZcbaktIzxWpgucQ&e=2097154040&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Мультаташечки
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=SBlK2WmHbgnc8dWbx4IruQ&e=2097154041&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Смайлик ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=SyKdcZDqx_CtBXP4f62R4w&e=2097154042&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Солнце
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=mEHqHnT-Sh296FdDYUeQbw&e=2097154042&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Cartoon Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=jYFm-4W_OXtHnlZ0lEJ3Bw&e=2097154043&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Ключайка
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=3qeEPX7_4-iAHlsa2dAQ0g&e=2097154044&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Музыкальные клипы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=bemumFU93YNFlKOhOpGM2A&e=2097154045&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Смотри Радио
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=UiqJOLIc4GwaWDMhRHImmg&e=2097154045&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Kronehit TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bc1b811349f526188c839d377913e16a/index.m3u8?s=PDPw-YPmkRQrzOi-RRfCkQ&e=2097154046&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Activa TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=F46Rzo9NhavzuVK8lBfqIA&e=2097154047&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",RU.TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=s4J2NNK-gZ5b3_is9VYK-w&e=2097154047&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",МузТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=p2N74ESXCxduQFpQRFnsyw&e=2097154049&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ТНТ Music
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=TdPIxqbhg3kedMF1NE2INg&e=2097154049&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",ММТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=uKian5LgCLAq-2YwBBpLaA&e=2097154050&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Now Rock
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=uQB_HXD3wYmXdo5dGM2ucw&e=2097154050&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",МузСоюз
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=l6Kcx2O53RORhpvf_7MsKg&e=2097154051&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Супердискотека 90х
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=TFEav82DbOgxr4mLaaWZNw&e=2097154051&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Big Hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=eyeWdsIN3Bsaun4EV1Y45A&e=2097154052&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Rock
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=XJA8gPGSn6vJdlyUR9Qiiw&e=2097154053&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Dance Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=5V_vYv7PjqqGTd8Nq4XiDA&e=2097154055&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Russian Hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=TWntpB-5hEWzPtnUIUxpHg&e=2097154056&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Гоп FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=MF9gaXu27nFGN-AQ1szzVg&e=2097154057&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Megamix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=kpzeqNLz7bW5plDIFQYWUw&e=2097154058&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Russian Mix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=N6oFmPj2bpgdm6LviYas6g&e=2097154058&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Deep
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=7Q4rL9kG3cpC6irxBt15_g&e=2097154059&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Phonk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=15zOZN8uYMlzknzGke147g&e=2097154059&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Chill House
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=59ZLY8XNKzT61MiFlIz79A&e=2097154060&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Drum n Bass
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=jp1e0TtKh-s_3ACfpP-FUQ&e=2097154060&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Chill-Out
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=UVb1Rgwxb6-QU3oNWUz7Kg&e=2097154061&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Techno by Innocence
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=zGbqaK5y7gBAYmvBeW-yqQ&e=2097154062&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Record Trance
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=gHO0k07XdzhrtkyPJyGf3Q&e=2097154062&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",VIVA Russia HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=bnuBBYRd8APfIJYH531spg&e=2097154063&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Матч ТВ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=lUQmTMiQH5Or7njGy8YP1Q&e=2097154063&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",NHL Network [US]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7a485ef5da9fe50ba939f36ca3e6ed96/index.m3u8?s=_8MVNcn3PKJNaxZChbOckw&e=2097154064&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",TNT SPORTS 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/3aa782bace452e7c4b9f81d767512147/index.m3u8?s=2rVqFpiBFfGxthrM-aYk2A&e=2097154066&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",NBA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=nn0xWAyRxcHrSZg1-xVv1w&e=2097154067&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",SKY SPORTS CRICKET
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=R_5xfyPcgYzijvrSGHq7hA&e=2097154068&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Golf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=NCIpk0YNfk0R__YLcqOPwA&e=2097154069&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Premier League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=vNIk78E2Sk4UlUnL6FAaWA&e=2097154069&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=XqRWkrSxDzKBMJjWptox-w&e=2097154070&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Sky Sports Tennis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=U-NHcruNys4LlcxQUhjnjw&e=2097154070&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Sports Grid
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=eFUaSxMUlZ1xCukVhqgISg&e=2097154071&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",TVS Classic Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=dJtrs8xVUL9kofn8Oo60KA&e=2097154071&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",beIN SPORTS XTRA Español
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=pYnGbtuA9sNhOt36jku10A&e=2097154071&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Волейбол
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=PXWxZGT8IgVUQbmAyuc0UA&e=2097154072&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Unbeaten
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/efc2833169ec20a3ea61197714bea6ab/index.m3u8?s=XdHxypuchmTxGEFxa0ZueQ&e=2097154072&scheme=https
