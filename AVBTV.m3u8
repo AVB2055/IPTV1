@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTINF:-1  group-title="🇷🇺Федеральные",Первый канал
 http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1  group-title="🇷🇺Федеральные",Россия 1
@@ -189,7 +190,7 @@ http://cdn2.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1  tvg-id="KulinarTV.ru@SD" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="🔎Познавательные",Кулнар ТВ
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1  tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" group-title="🔎Познавательные",Телекафе
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 http://tv.ttk.mx:9081
 #EXTINF:-1  tvg-id="SmotrimChestnyyDetektiv.ru@SD" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" group-title="🔎Познавательные",Смотрим Честный детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
@@ -937,7 +938,7 @@ http://tv.ttk.mx:9006
 http://tv.ttk.mx:9003
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Viasat Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",Viasat History
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",Viasat History [MPD]
 http://mfe02.cliptv.az/dash/Viasat_History_SD78905ty.ism/playlist.mpd
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Viasat Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
@@ -951,13 +952,13 @@ https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=AxHvs_RRTLemu-QdtzF8wA&e=2097153905&scheme=https
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",Amedia 2
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",Amedia 2 [MPD]
 http://mfe01.cliptv.az/dash/Amedia_2_SD_PIgjf67deV.ism/playlist.mpd
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Amedia Hit
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",TV1000
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",TV1000 [MPD]
 http://mfe02.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",TV1000 Русское кино
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",TV1000 Русское кино [MPD]
 http://mfe01.cliptv.az/dash/TV1000_Russkoe_Kino_SD_ghhkklhgjh.ism/playlist.mpd
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",TV1000 Action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
@@ -975,7 +976,7 @@ https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
 http://tv.ttk.mx:9036
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Киносат
 https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",Киносвидание
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",Киносвидание [MPD]
 http://mfe02.cliptv.az/dash/Kinosvidaniye_SDdho39d.ism/playlist.mpd
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",КиноХит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
@@ -1053,8 +1054,8 @@ https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=p2
 http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Первый канал
 http://31.131.141.195:8000/play/1010/index.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый канал HD [MPD]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый канал HD
+#EXTVLCOPT:http-user-agentilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895&scheme=https
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Россия 1 HD
 http://tv.ttk.mx:9075
@@ -1356,11 +1357,11 @@ https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.
 https://myradio24.org/tisradio_video.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",RADIO MILAZZO TV
 https://5926fc9c7c5b2.streamlock.net/9318/9318/chunklist.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый канал HD [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Первый канал HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895&scheme=https
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Россия 1 HD [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Россия 1 HD
 http://tv.ttk.mx:9075
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ HD [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",ТНТ HD
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=uBoYI7flaJ8ZBN9cpXRGSQ&e=2097153896&scheme=https
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Viasat History [MPD]
 http://mfe02.cliptv.az/dash/Viasat_History_SD78905ty.ism/playlist.mpd
@@ -1370,21 +1371,21 @@ http://mfe01.cliptv.az/dash/Animal_Planet_HD345wer.ism/playlist.mpd
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Дикий [MPD]
 http://mfe01.cliptv.az/dash/Oxota_i_Ribalka_SDkjk467.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Ностальгия [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Ностальгия
 http://tv.ttk.mx:9195
-#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",СТС
 http://tv.ttk.mx:9012
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Пятница [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Пятница
 http://tv.ttk.mx:9015
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Че [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Че
 http://tv.ttk.mx:9141
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Домашний [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Домашний
 http://tv.ttk.mx:9013
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Кухня ТВ [MPD]
 http://mfe02.cliptv.az/dash/Kuxnya_TV_SDlao150.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TLC HD [MPD]
 http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Беларусь 24 [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Беларусь 24
 http://tv.ttk.mx:9090
 #EXTINF:-1  group-title="🛡️ Резервные каналы",.Black [MPD]
 http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
@@ -1392,7 +1393,7 @@ http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
 http://mfe01.cliptv.az/dash/Sony_Sci_Fi_SDifz36n.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Amedia 2 [MPD]
 http://mfe01.cliptv.az/dash/Amedia_2_SD_PIgjf67deV.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ3 [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",ТВ3
 http://tv.ttk.mx:9014
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TV1000 [MPD]
 http://mfe02.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
@@ -1412,13 +1413,13 @@ http://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
 http://mfe01.cliptv.az/dash/Nashe_Novoe_Kino_SDfgffgfgf23.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Кинокомедия [MPD]
 http://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",TV XXI [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",TV XXI
 http://tv.ttk.mx:9067
 #EXTINF:-1  group-title="🛡️ Резервные каналы",VIP Serial HD [MPD]
 http://mfe02.cliptv.az/dash/MGM_HDqwervbyu78.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Amedia Premium HD [MPD]
 http://mfe02.cliptv.az/dash/Amedia_Premium_HD_PIVghghgh56.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Cinema [MPD]
+#EXTINF:-1  group-title="🛡️ Резервные каналы",Cinema
 http://tv.ttk.mx:9053
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Настоящее время
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
@@ -1659,7 +1660,7 @@ https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledst
 #EXTINF:-1  tvg-id="Oplot2.ru@SD" tvg-logo="https://nettv.live/uploads/allimg/21/1-210123195A80-L.jpg" group-title="🛡️ Резервные каналы",Oplot 2 (720p) [Geo-blocked]
 http://91.224.16.9:7779/Oplot_2/index.m3u8
 #EXTINF:-1  tvg-id="Pobeda.ru@SD" tvg-logo="https://i.imgur.com/4KiYSln.png" group-title="🛡️ Резервные каналы",Pobeda (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1  tvg-id="Prodvizhenie.ru@SD" tvg-logo="https://i.imgur.com/KlsnfG9.png" group-title="🛡️ Резервные каналы",Prodvizhenie (1080p)
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
@@ -1674,7 +1675,7 @@ https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1  tvg-id="Vetta24.ru@SD" tvg-logo="https://i.imgur.com/zKH1b5k.png" group-title="🛡️ Резервные каналы",Vetta 24 (576p) [Not 24/7]
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1  tvg-id="Vremya.ru@SD" tvg-logo="https://i.imgur.com/jZlj3ga.png" group-title="🛡️ Резервные каналы",Vremya (720p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
 #EXTINF:-1  tvg-id="Okhotairybalka.ru@SD" tvg-logo="https://i.imgur.com/nZwBaeW.png" group-title="🛡️ Резервные каналы",Okhota i rybalka (576p)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
@@ -1687,7 +1688,7 @@ https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
 #EXTINF:-1  tvg-id="TheExplorers.ru@SD" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" group-title="🛡️ Резервные каналы",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1  tvg-id="STSLove.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" group-title="🛡️ Резервные каналы",STS Love (576i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 #EXTINF:-1  tvg-id="Vkus.ru@SD" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" group-title="🛡️ Резервные каналы",Vkus (576p)
 http://178.134.1.158:8081/vkus/index.m3u8
