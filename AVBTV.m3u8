@@ -432,8 +432,6 @@ https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 https://bl.video.matchtv.ru/media/playlist/free_04fc20484b40a76bf33b537081ec7bf3/17_72438189/1080/6863fd17014b627e6f0027d538646428/2208978000.m3u8
 #EXTINF:-1  group-title="⛹🏿Спортивные",МАТЧ! СТРАНА
 https://bl.video.matchtv.ru/media/playlist/free_d10054e3245839377104585927f08479/17_72477605/1080/e59fd6ff6bcd963c255273eb25e5c38f/2208978000.m3u8
-#EXTINF:-1  group-title="⛹🏿Спортивные",Спортивный HD
-http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1  group-title="⛹🏿Спортивные",Старт Баскетбол
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
 #EXTINF:-1  group-title="⛹🏿Спортивные",Старт Триумф
@@ -1061,8 +1059,6 @@ http://31.131.141.195:8000/play/1010/index.m3u8
 https://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Россия 1
-http://31.131.141.195:8000/play/1020/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Матч ТВ
 http://tv.tuva.ru/machtv/index.m3u8
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Матч ТВ
@@ -2227,7 +2223,7 @@ https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=eF
 #EXTINF:-1 group-title="Rutube (VPN)",TVS Classic Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=dJtrs8xVUL9kofn8Oo60KA&e=2097154071&scheme=https
-#EXTINF:-1 group-title="Rutube (VPN)",beIN SPORTS XTRA Español
+#EXTINF:-1 group-title="Rutube (VPN)",beIN SPORTS XTRA Espanol
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=pYnGbtuA9sNhOt36jku10A&e=2097154071&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)",Волейбол
