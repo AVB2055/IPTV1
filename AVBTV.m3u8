@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz"
+﻿#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz"
 #EXTINF:-1  group-title="🇷🇺Федеральные",Первый канал
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https
 #EXTINF:-1  group-title="🇷🇺Федеральные",Россия 1
@@ -785,7 +785,7 @@ http://tv.ttk.mx:9189
 http://tv.ttk.mx:9194
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Ностальгия​
 http://tv.ttk.mx:9195
-#EXTINF:-1  tvg-id="TimelessDiziChannel.ru@SD" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="🎦📺Фильмы 🔹 Сериалы",Timeless Dizi Channel (Russia)
+#EXTINF:-1  tvg-id="TimelessDiziChannel.ru@SD" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="🎦📺Фильмы 🔹 Сериалы",🌑 Timeless Dizi Channel (Russia)
 https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы",FAN
 http://hlss.goodgame.ru/hls/157239.m3u8
@@ -1055,10 +1055,6 @@ https://5926fc9c7c5b2.streamlock.net/9318/9318/chunklist.m3u8
 http://tv.ttk.mx:9078
 #EXTINF:-1  group-title="🎶Музыкальные",Мультимузыка
 http://tv.ttk.mx:9045
-#EXTINF:-1  group-title="🎶Музыкальные",Song TV Russia
-http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
-#EXTINF:-1  group-title="🎶Музыкальные",Music Box Russia
-http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
 #EXTINF:-1 group-title="🎶Музыкальные",Vibee TV
 https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Шансон ТВ​
@@ -1187,8 +1183,6 @@ http://tv.ttk.mx:9026
 http://tv.ttk.mx:9063
 #EXTINF:-1  group-title="🧒Детские",Мульт
 http://tv.ttk.mx:9086
-#EXTINF:-1  group-title="🧒Детские",Смайлик ТВ​
-http://hls.peers.tv/streaming/smayliktv/126/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
 #EXTINF:-1  group-title="🧒Детские",Смайл ТВ​​
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
 #EXTINF:-1 group-title="🧒Детские",О!
