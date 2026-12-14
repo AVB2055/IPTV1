@@ -39,89 +39,7 @@ https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=mD
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=W_D5PUIkSURgGbNd_f4cwQ&e=2079393896&scheme=https
 #EXTINF:-1  group-title="🇷🇺Федеральные",Муз ТВ
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=JTAW4J-xV9JKMAUbJmgmIQ&e=2068506966&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",СТС Love
-http://tv.ttk.mx:9104
-#EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" group-title="🤣Развлекательные" ,СТС Love
-#EXTVLCOPT:http-user-agentlla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
-#EXTINF:-1  tvg-id="2x2.ru@" tvg-logo="https://i.imgur.com/fhQFLEl.png" group-title="🤣Развлекательные",2x2
-https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",НТВ конкурс Ты супер !
-https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",НТВ Своя Игра
-https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Суббота
-https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=fGF8IP-Az_cZHwwgk-of9w&e=2067815805&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
-http://tvoetv.space:8080/tvoetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ Юмор
-http://tvoetv.space:8080/tvoetv_humor/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
-https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=uwhizdZPB-2J2x80Ov49_A&e=2067815802&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",Че!
-https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",КВН ТВ
-https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
-#EXTINF:-1  tvg-id="U.ru@" tvg-logo="https://i.imgur.com/KDZvt0Q.png" group-title="🤣Развлекательные",Ю
-https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",8 канал
-http://cdn-01.bonus-tv.ru:80/8kanal/tracks-v1a1/index.m3u8
-#EXTINF:-1  tvg-id="red.ru@HD" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="🤣Развлекательные",.red
-http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:-1  tvg-id="KlukvaTV.ru@SD" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png" group-title="🤣Развлекательные",Klukva TV (1080p)
-https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1  tvg-id="Smotrim100k1.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="🤣Развлекательные",Smotrim 100% k 1 (1080p)
-https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
-#EXTINF:-1  tvg-id="Smotrim100Prazdnik.ru@SD" tvg-logo="https://i.imgur.com/NEcqFse.png" group-title="🤣Развлекательные",Smotrim 100% Prazdnik (1080p)
-https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
-#EXTINF:-1  tvg-id="Smotrim100Talkshow.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" group-title="🤣Развлекательные",Smotrim 100% Talk-show (1080p)
-https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Сарафан
-http://tv.ttk.mx:9044
-#EXTINF:-1  group-title="🤣Развлекательные",Точка отрыва
-http://tv.ttk.mx:9151
-#EXTINF:-1  tvg-id="Smotrim100Fakty.ru@SD" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="🤣Развлекательные",Smotrim 100% Fakty (1080p)
-https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",2x2
-https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",2x2
-http://185.23.80.23:8080/2x2/index.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
-https://tvoetv.space/tvoetv/video.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
-http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ Юмор
-http://tvoetv.space:8080/tvoetv_humor/video.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ - Юмор
-http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
-https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=33h8x0WD4pYRIQ77h5Wg_Q&e=2066519752&scheme=https
-#EXTINF:-1  group-title="🤣Развлекательные",Ю
-http://cdn-01.bonus-tv.ru/u/tracks-v1a1/mono.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",8 канал
-http://45.11.139.43:8555/8kanal/index.m3u8
-#EXTINF:-1  group-title="🤣Развлекательные",Че
-http://mfe01.cliptv.az/dash/Ce_SDdfhj4678h.ism/playlist.mpd
-#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
-http://tv.ttk.mx:9098
-#EXTINF:-1  group-title="🤣Развлекательные",2x2
-http://tv.ttk.mx:9099
-#EXTINF:-1  group-title="🤣Развлекательные",Суббота
-http://tv.ttk.mx:9105
-#EXTINF:-1  group-title="🤣Развлекательные",8 канал
-http://tv.ttk.mx:9134
-#EXTINF:-1  group-title="🤣Развлекательные",Че
-http://tv.ttk.mx:9141
-#EXTINF:-1 group-title="🤣Развлекательные",CHD-TV Rock
-http://194.26.229.213/chdtv_rock/index.m3u8
-#EXTINF:-1 group-title="🤣Развлекательные",TLC
-http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
-#EXTINF:-1 group-title="🤣Развлекательные",O2TV
-http://tv.ttk.mx:9059
-#EXTINF:-1 group-title="🤣Развлекательные",Точка ТВ
-http://tv.ttk.mx:9073
-#EXTINF:-1 group-title="🤣Развлекательные",7 tv
-http://tv.ttk.mx:9172
+
 #EXTINF:-1  group-title="🇷🇺Федеральные ✱",Первый канал
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1  group-title="🇷🇺Федеральные ✱",Первый канал
@@ -623,6 +541,89 @@ http://tv.ttk.mx:9142
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 tvg-id="Vkus.ru@SD" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" group-title="🔎Познавательные",Вкус
 http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",СТС Love
+http://tv.ttk.mx:9104
+#EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" group-title="🤣Развлекательные" ,СТС Love
+#EXTVLCOPT:http-user-agentlla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
+#EXTINF:-1  tvg-id="2x2.ru@" tvg-logo="https://i.imgur.com/fhQFLEl.png" group-title="🤣Развлекательные",2x2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",НТВ конкурс Ты супер !
+https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",НТВ Своя Игра
+https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Суббота
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=fGF8IP-Az_cZHwwgk-of9w&e=2067815805&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
+http://tvoetv.space:8080/tvoetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ Юмор
+http://tvoetv.space:8080/tvoetv_humor/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=uwhizdZPB-2J2x80Ov49_A&e=2067815802&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",Че!
+https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",КВН ТВ
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1  tvg-id="U.ru@" tvg-logo="https://i.imgur.com/KDZvt0Q.png" group-title="🤣Развлекательные",Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",8 канал
+http://cdn-01.bonus-tv.ru:80/8kanal/tracks-v1a1/index.m3u8
+#EXTINF:-1  tvg-id="red.ru@HD" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="🤣Развлекательные",.red
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1  tvg-id="KlukvaTV.ru@SD" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png" group-title="🤣Развлекательные",Klukva TV (1080p)
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1  tvg-id="Smotrim100k1.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="🤣Развлекательные",Smotrim 100% k 1 (1080p)
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1  tvg-id="Smotrim100Prazdnik.ru@SD" tvg-logo="https://i.imgur.com/NEcqFse.png" group-title="🤣Развлекательные",Smotrim 100% Prazdnik (1080p)
+https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+#EXTINF:-1  tvg-id="Smotrim100Talkshow.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" group-title="🤣Развлекательные",Smotrim 100% Talk-show (1080p)
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Сарафан
+http://tv.ttk.mx:9044
+#EXTINF:-1  group-title="🤣Развлекательные",Точка отрыва
+http://tv.ttk.mx:9151
+#EXTINF:-1  tvg-id="Smotrim100Fakty.ru@SD" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="🤣Развлекательные",Smotrim 100% Fakty (1080p)
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",2x2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",2x2
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
+https://tvoetv.space/tvoetv/video.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ Юмор
+http://tvoetv.space:8080/tvoetv_humor/video.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Твоё ТВ - Юмор
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=33h8x0WD4pYRIQ77h5Wg_Q&e=2066519752&scheme=https
+#EXTINF:-1  group-title="🤣Развлекательные",Ю
+http://cdn-01.bonus-tv.ru/u/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",8 канал
+http://45.11.139.43:8555/8kanal/index.m3u8
+#EXTINF:-1  group-title="🤣Развлекательные",Че
+http://mfe01.cliptv.az/dash/Ce_SDdfhj4678h.ism/playlist.mpd
+#EXTINF:-1  group-title="🤣Развлекательные",ТНТ4
+http://tv.ttk.mx:9098
+#EXTINF:-1  group-title="🤣Развлекательные",2x2
+http://tv.ttk.mx:9099
+#EXTINF:-1  group-title="🤣Развлекательные",Суббота
+http://tv.ttk.mx:9105
+#EXTINF:-1  group-title="🤣Развлекательные",8 канал
+http://tv.ttk.mx:9134
+#EXTINF:-1  group-title="🤣Развлекательные",Че
+http://tv.ttk.mx:9141
+#EXTINF:-1 group-title="🤣Развлекательные",CHD-TV Rock
+http://194.26.229.213/chdtv_rock/index.m3u8
+#EXTINF:-1 group-title="🤣Развлекательные",TLC
+http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
+#EXTINF:-1 group-title="🤣Развлекательные",O2TV
+http://tv.ttk.mx:9059
+#EXTINF:-1 group-title="🤣Развлекательные",Точка ТВ
+http://tv.ttk.mx:9073
+#EXTINF:-1 group-title="🤣Развлекательные",7 tv
+http://tv.ttk.mx:9172
 #EXTINF:-1  group-title="🎶Музыкальные",CHD-TV RU Rock
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
 #EXTINF:-1  tvg-id="DanceHits80.ru@" tvg-logo="https://i.imgur.com/uMw3kks.png" group-title="🎶Музыкальные",DanceHits80
