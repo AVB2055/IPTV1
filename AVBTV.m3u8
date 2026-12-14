@@ -152,8 +152,6 @@ http://rt-doc.rttv.com/dvr/rtdru/rtdru720.m3u8
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",World Fashion
 http://cdn.wfc.tv/cdn/stream-rus-720p.m3u8
-#EXTINF:-1  group-title="🔎Познавательные",World Fashion Channel
-http://live-3.otcnet.ru/wfcrus/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",World Fashion Channel En
 http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
 #EXTINF:-1  tvg-id="BigAsia.ru@" tvg-logo="https://i.imgur.com/vruuPKF.png" group-title="🔎Познавательные",Большая Азия
