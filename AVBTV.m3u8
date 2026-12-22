@@ -76,8 +76,7 @@ https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1  group-title="Дубль-Федеральные",Россия К​​
 http://31.131.141.195:8000/play/1060/index.m3u8
-#EXTINF:-1  group-title="Дубль-Федеральные",СПАС​
-http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1  group-title="Дубль-Федеральные",СТС​
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="Дубль-Федеральные" ,ТВ Центр
@@ -348,8 +347,6 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Смотрим Честный детектив​
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="🔎Познавательные",Союз
-http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-id="2426" tvg-logo="http://epg.one/img2/2426.png" group-title="🔎Познавательные" ,ТАЙНА
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=c8QpRpmrAZvsY42GKJw97g&e=2068731804&scheme=https
 #EXTINF:-1 group-title="🔎Познавательные",Тонус​
@@ -560,10 +557,6 @@ https://venera.movify.tv/Multimania_16_9/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-logo="http://epg.one/img2/1757.png" group-title="🧒Детские" ,О!
 http://tv.ttk.mx:9092
-#EXTINF:-1  group-title="🧒Детские",Радость Моя
-https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="2287" tvg-logo="http://epg.one/img2/2287.png" group-title="🧒Детские" ,Радость моя
-https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 #EXTINF:-1  group-title="🧒Детские",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1  tvg-id="Smotrim100Detskoe.ru@SD" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="🧒Детские",Смотрим 100% Детское​
@@ -1056,5 +1049,13 @@ https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Ю​
 https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 group-title="☦️Религиозные",Союз
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1  group-title="☦️Религиозные",СПАС​
+http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  group-title="☦️Религиозные",Радость Моя
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="2287" tvg-logo="http://epg.one/img2/2287.png" group-title="☦️Религиозные" ,Радость моя
+https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 #EXTINF:-1 tvg-id="nadezhda" tvg-logo="https://iptvx.one/picons/nadezhda.png" group-title="☦️Религиозные" ,Надежда HD
 http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/tracks-v1a1/mono.m3u8?hls_proxy_host=5edf215ae950326c87f8788991c1ffc7
