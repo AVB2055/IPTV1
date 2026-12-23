@@ -681,13 +681,32 @@ https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 #EXTINF:-1  tvg-id="Smotrim100Muzhskoe.ru@SD" tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="🎦📺Фильмы 🔹 Сериалы",Смотрим 100% Мужское​
 https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="☦️Религиозные",Союз
+#EXTINF:-1 group-title="☦️Религиозные",Life TV
+http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
+#EXTINF:-1 tvg-id="TsargradTV.ru@SD" tvg-logo="https://i.imgur.com/34RINpb.png" group-title="☦️Религиозные",Tsargrad TV (1080p) [Geo-blocked]
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
+#EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="☦️Религиозные",TV Mana Russkiy
+https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="☦️Религиозные",Мана Церковь Онлайн [Not 24/7]
+https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="muzsoyuz" group-title="☦️Религиозные",МузСоюз
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 tvg-id="nadezhda" group-title="☦️Религиозные",Надежда
+https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w3OewHc.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="soyuz" group-title="☦️Религиозные",Союз​
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1  group-title="☦️Религиозные",СПАС​
-http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1  group-title="☦️Религиозные",Радость Моя
-https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="2287" tvg-logo="http://epg.one/img2/2287.png" group-title="☦️Религиозные" ,Радость моя
-https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
-#EXTINF:-1 tvg-id="nadezhda" tvg-logo="https://iptvx.one/picons/nadezhda.png" group-title="☦️Религиозные" ,Надежда HD
-http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/tracks-v1a1/mono.m3u8?hls_proxy_host=5edf215ae950326c87f8788991c1ffc7
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​
+http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/2016/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​
+http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/9112/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​​
+http://dmi3y-tv.online/hls/CH_SOYUZHD.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​​​
+http://dmitry-tv.ddns.net/hls/CH_SOYUZHD.m3u8
+#EXTINF:-1 tvg-id="tri-angela" group-title="☦️Религиозные",Три Ангела
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 group-title="☦️Религиозные",Хузур
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+
