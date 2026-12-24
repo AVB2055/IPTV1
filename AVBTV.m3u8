@@ -1,5 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz" tvg-shift="-4"
-
+﻿#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz" tvg-shift="-4"
 #EXTINF:-1  group-title="🇷🇺Федеральные",Первый канал
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https
 #EXTINF:-1  group-title="🇷🇺Федеральные",Россия 1
@@ -83,8 +82,6 @@ http://tshift-1.telecoma.tv/sts/index.m3u8
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 #EXTINF:-1  group-title="Дубль-Федеральные",ТВЦ​
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1  tvg-id="Radio1.ru@SD" tvg-logo="https://radiopotok.ru/f/station/512/1812.png" group-title="📻Радио",Радио 1
-https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1  group-title="📻Радио",Радио Вести FM
 https://stream.smotrim.ru/hls/vesti_fm/playlist_5.m3u8
 #EXTINF:-1  group-title="📻Радио",Радио Говорит Москва
@@ -109,8 +106,6 @@ http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/track
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
 #EXTINF:-1  group-title="👁Информационные",CGTN
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1  group-title="👁Информационные",CGTN Русский
-https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 #EXTINF:-1  group-title="👁Информационные",DW Russia [СМИ иноагент]
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 #EXTINF:-1  group-title="👁Информационные",Euronews Russian [СМИ иноагент]
@@ -165,8 +160,6 @@ https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=378
 https://streaming.thestream.cyou/live/213-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1  group-title="👁Информационные",ОСН
 https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
-#EXTINF:-1  group-title="👁Информационные",ПРНК
-https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
 #EXTINF:-1  group-title="👁Информационные",РБК
 http://e8-online-video.rbc.ru/online2/rbctvhd_1080p/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="👁Информационные" ,РБК​
@@ -185,8 +178,6 @@ https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 http://194.143.148.28:8080/Mir24/mpegts
 #EXTINF:-1 tvg-id="TsargradTV.ru@SD" tvg-logo="https://i.imgur.com/34RINpb.png" group-title="👁Информационные",Царьград
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
-#EXTINF:-1 group-title="👁Информационные",Эхо
-https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",ART
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 tvg-id="ART.ru@SD" tvg-logo="https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp" group-title="🔎Познавательные" ,ART​
@@ -255,8 +246,6 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 group-title="🔎Познавательные" tvg-id="zvezda-plus" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда Плюс​​​
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
-#EXTINF:-1 tvg-id="1036" tvg-logo="http://epg.one/img2/1036.png" group-title="🔎Познавательные" ,История
-http://tv.ttk.mx:9048
 #EXTINF:-1  group-title="🔎Познавательные",Калейдоскоп ТВ
 http://cdn-01.bonus-tv.ru:80/Kaleidoskop_edge/index.m3u8
 #EXTINF:-1 tvg-id="kongresstv" tvg-logo="https://iptvx.one/picons/kongresstv.png" group-title="🔎Познавательные" ,Конгресс ТВ
@@ -267,8 +256,6 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 http://cdn-01.bonus-tv.ru:80/kriktv_edge/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Крик-ТВ​​
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1  tvg-id="KulinarTV.ru@SD" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="🔎Познавательные",Кулнар ТВ
-https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru@SD" tvg-logo="https://minidey.ru/media/images/minidey_banner.png" group-title="🔎Познавательные" ,Министерство идей
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1  tvg-id="MoskvaDoveriye.ru@" tvg-logo="https://i.imgur.com/QDqDQzt.png" group-title="🔎Познавательные",Москва Доверие
@@ -309,8 +296,6 @@ https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",НТВ Стиль​​
 http://cdn2.ntv.ru/th_style/playlist.m3u8
-#EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="🔎Познавательные" ,НТВ Стиль​​​
-http://cdn2.ntv.ru/th_style/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="otkryty-mir" tvg-logo="https://iptvx.one/picons/otkryty-mir.png" group-title="🔎Познавательные",Открытый мир
 http://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov" tvg-logo="https://iptvx.one/picons/oxotnik-i-rybolov.png" group-title="🔎Познавательные",Охотник и рыболов
@@ -463,24 +448,16 @@ https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Reload Radio Music Power
 http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Spirit TV
-https://cdnlive.myspirit.tv/LS-ATL-43240-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Country Greats
 https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Stingray Cristian Pop & Rock
-https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Easy Listening
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Euro Hits
 https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Exitos Regional Mexicanos
 https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Stingray Flashback 70s
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Hits Brasiletros
 https://lotus.stingray.com/manifest/ose-212ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Stingray Nothin' But 90s
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Pop Mexicano 80S
 https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Qello Concerts by Stingray
@@ -491,12 +468,8 @@ https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Tik Tok Radio
 https://lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Stingray Today's KPOP
-https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Stingray Today's Latin Pop
 https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",Stingray Urban Beat
-https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="zhar-ptica" tvg-logo="https://iptvx.one/picons/zhar-ptica.png" group-title="🎶Музыкальные" ,Жар Птица
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=2r54ZPgnc2r3TX_Z4F-zEg&e=2070623526&scheme=https
 #EXTINF:-1  group-title="🎶Музыкальные",Матур ТВ
@@ -505,8 +478,6 @@ https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",МузТВ
 http://31.131.141.195:8000/play/2100/index.m3u8
-#EXTINF:-1 group-title="🎶Музыкальные" ,Музыка 1 International
-https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1  group-title="🎶Музыкальные",Страна FM
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 #EXTINF:-1  tvg-id="ShansonTV.ru@SD" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="🎶Музыкальные",Шансон
@@ -589,8 +560,6 @@ https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.
 http://tv.ttk.mx:9028
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,Индийское Кино
 http://188.113.190.12/329/index.m3u8
-#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" ,Кино 1 International
-https://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,Киноман
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1  group-title="🎦📺Фильмы 🔹 Сериалы",Киномикс
@@ -687,7 +656,7 @@ https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="☦️Религиозные",Мана Церковь Онлайн [Not 24/7]
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="☦️Религиозные",Мана Церковь Онлайн [Not 24/7]
+#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="☦️Религиозные",Мана Церковь Онлайн [Not 24/7]​
 https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="nadezhda" group-title="☦️Религиозные",Надежда
 https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
@@ -698,10 +667,6 @@ http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/2016/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​
-http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/9112/index.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​​
-http://dmi3y-tv.online/hls/CH_SOYUZHD.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​​​
 http://dmitry-tv.ddns.net/hls/CH_SOYUZHD.m3u8
 #EXTINF:-1 tvg-id="tri-angela" group-title="☦️Религиозные",Три Ангела
 https://hls.tv.3angels.ru/stream.m3u8
