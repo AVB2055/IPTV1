@@ -1,4 +1,5 @@
-﻿#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz" tvg-shift="-4"
+#EXTM3U
+
 #EXTINF:-1  group-title="🇷🇺Федеральные",Первый канал
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https
 #EXTINF:-1  group-title="🇷🇺Федеральные",Россия 1
@@ -184,7 +185,7 @@ http://185.23.80.23:8080/ART/index.m3u8
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 group-title="🔎Познавательные",Fashion
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
-#EXTINF:-1  tvg-id="FashionTV.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="🔎Познавательные",FashionTV (Russia)
+#EXTINF:-1 tvg-id="FashionTV.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="🔎Познавательные" ,Fashion
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="2418" tvg-logo="http://epg.one/img2/2418.png" group-title="🔎Познавательные" ,Galaxy
 http://tv.ttk.mx:9071
@@ -262,7 +263,7 @@ https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Моя Планета
 http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="🔎Познавательные" ,Мужское
+#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="🔎Познавательные" ,Мужской
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="muzhskoy" tvg-logo="https://iptvx.one/picons/muzhskoy.png" group-title="🔎Познавательные" ,Мужской
 https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8
@@ -344,8 +345,6 @@ http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 https://tvrlive.susu.ru/1800k/playlist.m3u8
 #EXTINF:-1  group-title="🤣Развлекательные",2x2
 http://185.23.80.23:8080/2x2/index.m3u8
-#EXTINF:-1 tvg-id="1021" tvg-logo="http://rafail1982.uz/logo/MTV.png" group-title="🤣Развлекательные" ,MTV
-http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="🤣Развлекательные",RAZ 3
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="rutube-tv" tvg-logo="https://iptvx.one/picons/rutube-tv.png" group-title="🤣Развлекательные" ,RUTUBE TV
@@ -664,8 +663,6 @@ https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-id="soyuz" group-title="☦️Религиозные",Союз​
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​
-http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/2016/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" tvg-id="soyuz" group-title="☦️Религиозные",Союз​​​
 http://dmitry-tv.ddns.net/hls/CH_SOYUZHD.m3u8
 #EXTINF:-1 tvg-id="tri-angela" group-title="☦️Религиозные",Три Ангела
