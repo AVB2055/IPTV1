@@ -145,6 +145,8 @@ http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
 http://online.video.rbc.ru/online/rbctv_1080p/index.m3u8
 #EXTINF:-1 group-title="👁Информационные",РБК​​​​
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
+#EXTINF:-1  group-title="👁Информационные",Соловьев LIVE
+https://stream.smotrim.ru/hls/solovievlive/playlist_5.m3u8
 #EXTINF:-1 group-title="👁Информационные",Союзный
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1  group-title="👁Информационные",Тонус
