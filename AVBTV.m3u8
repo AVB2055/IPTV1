@@ -65,6 +65,10 @@ http://185.23.80.23:8080/REN/index.m3u8
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1  group-title="Дубль-Федеральные",СТС​
 http://tshift-1.telecoma.tv/sts/index.m3u8
+#EXTINF:-1  group-title="📻Радио",Радио Вести FM
+https://stream.smotrim.ru/hls/vesti_fm/playlist_5.m3u8
+#EXTINF:-1  group-title="📻Радио",Радио Говорит Москва
+https://video.govoritmoskva.ru/rufm/index.m3u8
 #EXTINF:-1  group-title="📻Радио",Радио России
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
 #EXTINF:-1  group-title="📻Радио",Радио Спутник
