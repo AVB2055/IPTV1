@@ -1,167 +1,113 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/EPG_LITE.xml.gz" x-tvg-url="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/EPG_LITE.xml.gz"
-#EXTINF:-1 tvg-id="935" tvg-logo="http://epg.one/img2/935.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[2] [X]🟥 .black
+#EXTINF:-1 tvg-id="935" tvg-logo="http://epg.one/img2/935.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [X][0] .black
 http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
-#EXTINF:-1 tvg-id="1371" tvg-logo="http://epg.one/img2/1371.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [X]🟥 Amedia 1
+#EXTINF:-1 tvg-id="1371" tvg-logo="http://epg.one/img2/1371.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[2] [X][0] Amedia 1
 http://mfe02.cliptv.az/dash/A1_SDoioioi65.ism/playlist.mpd
-#EXTINF:-1 tvg-id="2403" tvg-logo="http://epg.one/img2/2403.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[3] [X]🟥 Иллюзион +
-http://tv.ttk.mx:9028
-#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [H]🟥 Киноман
+#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [E][100] Киноман
 http://185.121.1.163:8083/Kinoman/index.m3u8
-#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png",[1] [G]🟥 Кинопремьера
+#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png",[1] [E][100] Кинопремьера
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
-#EXTINF:-1 tvg-id="2493" tvg-logo="http://epg.one/img2/2493.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[3] [X]🟥 Киноужас HD
-http://tv.ttk.mx:9193
-#EXTINF:-1 tvg-id="lubimoe-kino" tvg-logo="https://iptvx.one/picons/lubimoe-kino.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[2] [D]🟨 Любимое кино
+#EXTINF:-1 tvg-id="lubimoe-kino" tvg-logo="https://iptvx.one/picons/lubimoe-kino.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [D][100] Любимое кино
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/20014/index.m3u8
-#EXTINF:-1 tvg-id="518" tvg-logo="http://epg.one/img2/518.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[3] [X]🟥 НСТ​
-http://tv.ttk.mx:9057
-#EXTINF:-1 tvg-id="53" tvg-logo="http://epg.one/img2/53.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[3] [X]🟥 Русский Иллюзион
-http://tv.ttk.mx:9027
-#EXTINF:-1 tvg-id="401" tvg-logo="http://epg.one/img2/401.png" group-title="🎦📺Фильмы 🔹 Сериалы" ,[3] [X]🟥 Русский роман
-http://tv.ttk.mx:9085
-#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [B]🟩 Смотрим 100% Классика
+#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [B][100] Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [E]🟩 Феникс+Кино
+#EXTINF:-1 group-title="🎦📺Фильмы 🔹 Сериалы" ,[1] [D][100] Феникс+Кино
 http://88.218.242.237:8001/feniks_plus_kino_HD
-#EXTINF:-1 group-title="",[1] [H]🟥 2x2
+#EXTINF:-1 group-title="",[1] [H][100] 2x2
 http://5.188.221.43:8080/play/2x2
-#EXTINF:-1 group-title="" tvg-logo="https://www.aparatchi.com/images/TV/7xmusic.png",[1] [H]🟥 7X MUSIC
+#EXTINF:-1 group-title="" tvg-logo="https://www.aparatchi.com/images/TV/7xmusic.png",[1] [H][0] 7X MUSIC
 https://stream.e2is.in/hls/7xMusic.m3u8
-#EXTINF:-1 group-title="" tvg-logo="https://i.imgur.com/V6Kaqha.png",[1] [D]🟩 ACCDN
+#EXTINF:-1 group-title="" tvg-logo="https://i.imgur.com/V6Kaqha.png",[1] [E][0] ACCDN
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Arkhyz24.ru@SD" tvg-logo="https://i.imgur.com/blAtdkJ.png" group-title="",[2] [B]🟩 Arkhyz 24
+#EXTINF:-1 tvg-id="Arkhyz24.ru@SD" tvg-logo="https://i.imgur.com/blAtdkJ.png" group-title="",[2] [C][100] Arkhyz 24
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="" ,[1] [A]🟩 Channel-16
+#EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="" ,[1] [A][100] Channel-16
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
-#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="",[1] [X]🟥 Chasse & Peche (540p)
+#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="",[3] [D][<100] Chasse & Peche (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="",[1] [E]🟩 Detective Jam
+#EXTINF:-1 group-title="",[1] [E][100] Detective Jam
 http://88.218.242.237:8001/DetectiveJam_HD
-#EXTINF:-1  tvg-id="CartoonClassics.ru@SD" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="🧒Детские",[1] [H]🟥 Cartoon Classics (Russia)
+#EXTINF:-1  tvg-id="CartoonClassics.ru@SD" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="🧒Детские",[1] [H][100] Cartoon Classics (Russia)
 http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 tvg-id="1757" tvg-logo="http://epg.one/img2/1757.png" group-title="🧒Детские" ,[3] [X]🟥 О!
-http://tv.ttk.mx:9092
-#EXTINF:-1  group-title="🎶Музыкальные",[2] [G]🟩 [G] Power Love
+#EXTINF:-1  group-title="🎶Музыкальные",[2] [G][100] [G] Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",[1] [D]🟩 Reload Radio Music Power
+#EXTINF:-1  group-title="🎶Музыкальные",[2] [D][100] Reload Radio Music Power
 http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
-#EXTINF:-1 group-title="🎶Музыкальные" ,[1] [C]🟩 Stingray CMusic
+#EXTINF:-1 group-title="🎶Музыкальные" ,[1] [D][100] Stingray CMusic
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",[1] [C]🟩 Stingray Country Greats
+#EXTINF:-1  group-title="🎶Музыкальные",[1] [H][0] Stingray Country Greats
 https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1  group-title="🎶Музыкальные",[1] [C]🟩 Stingray Qello Concerts by Stingray
+#EXTINF:-1  group-title="🎶Музыкальные",[2] [D][100] Stingray Qello Concerts by Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="🎶Музыкальные" ,[1] [C]🟩 Stingray The Spa
+#EXTINF:-1 group-title="🎶Музыкальные" ,[2] [D][100] Stingray The Spa
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="🎶Музыкальные" ,[1] [E]🟥 Музыка Первого
+#EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="🎶Музыкальные" ,[1] [D][100] Музыка Первого
 http://rtmp.one.by:1300
-#EXTINF:-1 tvg-id="2418" tvg-logo="http://epg.one/img2/2418.png" group-title="🔎Познавательные" ,[3] [X]🟥 Galaxy
-http://tv.ttk.mx:9071
-#EXTINF:-1  tvg-id="TVPRO.ru@" tvg-logo="https://i.imgur.com/sbuSefI.png" group-title="🔎Познавательные",[1] [B]🟩 TV PRO
+#EXTINF:-1  tvg-id="TVPRO.ru@" tvg-logo="https://i.imgur.com/sbuSefI.png" group-title="🔎Познавательные",[1] [B][100] TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:-1 tvg-id="2008" tvg-logo="http://epg.one/img2/2008.png" group-title="🔎Познавательные" ,[1] [X]🟥 Авто 24
+#EXTINF:-1 tvg-id="2008" tvg-logo="http://epg.one/img2/2008.png" group-title="🔎Познавательные" ,[1] [X][0] Авто 24
 http://mfe02.cliptv.az/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
-#EXTINF:-1 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" group-title="🔎Познавательные" ,[1] [X]🟥 Дикий
+#EXTINF:-1 tvg-id="2283" tvg-logo="http://epg.one/img2/2283.png" group-title="🔎Познавательные" ,[1] [X][0] Дикий
 http://mfe01.cliptv.az/dash/Oxota_i_Ribalka_SDkjk467.ism/playlist.mpd
-#EXTINF:-1 tvg-id="16" tvg-logo="http://rafail1982.uz/logo/Доктор.png" group-title="🔎Познавательные" ,[3] [X]🟥 Доктор​
-http://tv.ttk.mx:9058
-#EXTINF:-1 tvg-id="2443" tvg-logo="http://epg.one/img2/2443.png" group-title="🔎Познавательные" ,[3] [X]🟥 Драйв
-http://tv.ttk.mx:9039
-#EXTINF:-1 group-title="🔎Познавательные" ,[1] [H]🟥 Еда
+#EXTINF:-1 group-title="🔎Познавательные" ,[1] [H][100] Еда
 http://88.218.242.237:8001/eda
-#EXTINF:-1 tvg-id="2432" tvg-logo="http://epg.one/img2/2432.png" group-title="🔎Познавательные" ,[3] [X]🟥 Живая Планета
-http://tv.ttk.mx:9047
-#EXTINF:-1 tvg-id="2450" tvg-logo="http://epg.one/img2/2450.png" group-title="🔎Познавательные" ,[3] [X]🟥 Психология
-http://tv.ttk.mx:9033
-#EXTINF:-1 tvg-id="2402" tvg-logo="http://epg.one/img2/2402.png" group-title="🔎Познавательные" ,[3] [X]🟥 Ретро
-http://tv.ttk.mx:9032
-#EXTINF:-1 tvg-id="434" tvg-logo="http://epg.one/img2/434.png" group-title="🔎Познавательные" ,[3] [X]🟥 Усадьба
-http://tv.ttk.mx:9037
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",[1] [D]🟩 Авто 24​
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",[1] [D][100] Авто 24​
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1  group-title="Оргтехсервис (VPN)",[1] [D]🟩 Живи Активно
+#EXTINF:-1  group-title="Оргтехсервис (VPN)",[1] [D][100] Живи Активно
 https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
-#EXTINF:-1 tvg-id="2451" tvg-logo="http://epg.one/img2/2451.png" group-title="🤣Развлекательные" ,[3] [X]🟥 Вопросы и ответы
-http://tv.ttk.mx:9038
-#EXTINF:-1 tvg-id="663" tvg-logo="http://epg.one/img2/663.png" group-title="🤣Развлекательные" ,[3] [X]🟥 Сарафан
-http://tv.ttk.mx:9044
-#EXTINF:-1  group-title="🤣Развлекательные",[1] [B]🟩 Смотрим 100% Ток-шоу
+#EXTINF:-1  group-title="🤣Развлекательные",[1] [B][100] Смотрим 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
-#EXTINF:-1 tvg-id="domkino-premium" tvg-logo="https://iptvx.one/picons/domkino-premium.png" group-title="Фильмы 🔹 Сериалы" ,[1] [D]🟨 Дом кино Премиум
+#EXTINF:-1 tvg-id="domkino-premium" tvg-logo="https://iptvx.one/picons/domkino-premium.png" group-title="Фильмы 🔹 Сериалы" ,[1] [D][<100] Дом кино Премиум
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/911/index.m3u8
-#EXTINF:-1 group-title="Федеральные" ,[1] [G]🟩 [G] Россия 24
+#EXTINF:-1 group-title="Федеральные" ,[1] [G][100] [G] Россия 24
 http://91.210.192.13:1000/russia-24
-#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://iptvx.one/picons/zvezda.png" group-title="Федеральные" ,[3] [D]🟨 Звезда
+#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://iptvx.one/picons/zvezda.png" group-title="Федеральные" ,[1] [X][0] Звезда
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/9098/index.m3u8
-#EXTINF:-1 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="Федеральные" ,[1] [X]🟥 НТВ
+#EXTINF:-1 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="Федеральные" ,[1] [D][<100] НТВ
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/213/index.m3u8
-#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/ПЕРВЫЙ КАНАЛ.png" group-title="Федеральные" ,[1] [H]🟥 Первый канал
+#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/ПЕРВЫЙ КАНАЛ.png" group-title="Федеральные" ,[1] [H][100] Первый канал
 http://5.188.221.43:8080/play/ort
-#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/РЕН ТВ.png" group-title="Федеральные" ,[1] [H]🟥 Рен ТВ
+#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/РЕН ТВ.png" group-title="Федеральные" ,[1] [H][100] Рен ТВ
 http://5.188.221.43:8080/play/ren-tv
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Федеральные" ,[3] [D]🟨 Россия 1
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Федеральные" ,[1] [D][0] Россия 1
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/7252/index.m3u8
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Федеральные" ,[1] [D]🟨 Россия 1
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Федеральные" ,[2] [E][100] Россия 1
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/9202/index.m3u8
-#EXTINF:-1 group-title="Федеральные" ,[1] [H]🟥 Россия 24
+#EXTINF:-1 group-title="Федеральные" ,[1] [H][100] Россия 24
 http://5.188.221.43:8080/play/rossia_24
-#EXTINF:-1 tvg-id="tnt" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="Федеральные" ,[1] [X]🟥 ТНТ
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="Федеральные" ,[2] [D][<100] ТНТ
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/7251/index.m3u8
-#EXTINF:-1  group-title="⛹🏿Спортивные",[1] [B]🟩 Матч Премьер
+#EXTINF:-1  group-title="⛹🏿Спортивные",[1] [B][100] Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[3] [X]🟥 Матч! Боец
-http://tv.ttk.mx:9107
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[1] [D]🟩 Матч! Страна
+#EXTINF:-1 group-title="⛹🏿Спортивные" ,[1] [D][100] Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[3] [X]🟥 Матч! футбол 1
-http://tv.ttk.mx:9108
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[3] [X]🟥 МАТЧ! ФУТБОЛ 2
-http://tv.ttk.mx:9111
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[3] [X]🟥 Матч! Футбол 3
-http://tv.ttk.mx:9112
-#EXTINF:-1 group-title="⛹🏿Спортивные" ,[2] [D]🟩 Мото Драйв
+#EXTINF:-1 group-title="⛹🏿Спортивные" ,[2] [D][0] Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
-#EXTINF:-1 tvg-id="start-basket" tvg-logo="https://iptvx.one/picons/start-basket.png" group-title="⛹🏿Спортивные" ,[2] [C]🟩 Старт Баскет
+#EXTINF:-1 tvg-id="start-basket" tvg-logo="https://iptvx.one/picons/start-basket.png" group-title="⛹🏿Спортивные" ,[2] [X][0] Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
-#EXTINF:-1 tvg-id="start-triumf" tvg-logo="https://iptvx.one/picons/start-triumf.png" group-title="⛹🏿Спортивные" ,[2] [D]🟩 Старт Триумф
+#EXTINF:-1 tvg-id="start-triumf" tvg-logo="https://iptvx.one/picons/start-triumf.png" group-title="⛹🏿Спортивные" ,[2] [X][0] Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8
-#EXTINF:-1 tvg-id="617" tvg-logo="http://epg.one/img2/617.png" group-title="⛹🏿Спортивные" ,[3] [X]🟥 Точка Отрыва
-http://tv.ttk.mx:9151
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 Матч Премьер
-http://tv.ttk.mx:10000
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 Матч ТВ
-http://tv.ttk.mx:9002
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 Матч! Арена
-http://tv.ttk.mx:9153
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 Матч! Игра
-http://tv.ttk.mx:9152
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 Матч! Страна
-http://tv.ttk.mx:9154
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 МАТЧ! ФУТБОЛ 1
-http://tv.ttk.mx:9114
-#EXTINF:-1 tvg-logo="https://i.imgur.com/P2ReH1u.png" group-title="Спортивные" ,[1] [E]🟩 Матч! Футбол 3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/P2ReH1u.png" group-title="Спортивные" ,[1] [E][100] Матч! Футбол 3
 http://185.57.68.33/110/mpegts
-#EXTINF:-1 group-title="Спортивные" ,[3] [X]🟥 МАТЧ! ФУТБОЛ 3
-http://tv.ttk.mx:9116
-#EXTINF:-1 tvg-id="start" group-title="Спортивные" ,[2] [C]🟥 Старт
+#EXTINF:-1 tvg-id="start" group-title="Спортивные" ,[2] [X][0] Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8
-#EXTINF:-1 tvg-id="start-basket" group-title="Спортивные" ,[2] [C]🟩 Старт Баскет
+#EXTINF:-1 tvg-id="start-basket" group-title="Спортивные" ,[2] [X][0] Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/480p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
-#EXTINF:-1 group-title="Спортивные" ,[1] [D]🟩 Старт Триумф
+#EXTINF:-1 group-title="Спортивные" ,[1] [D][100] Старт Триумф
 http://88.218.242.237:8001/Start_Triumf_HD
-#EXTINF:-1  group-title="🇷🇺Федеральные",[1] [B]🟩 Матч ТВ
+#EXTINF:-1  group-title="🇷🇺Федеральные",[1] [X][0] Матч ТВ
 https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
-#EXTINF:-1 group-title="👁Информационные" ,[2] [H]🟥 Настоящее время
+#EXTINF:-1 group-title="👁Информационные" ,[2] [H][0] Настоящее время
 https://rferl-ingest.akamaized.net/hls/live/2121657-b/tvmc05/playlist_1080.m3u8
-#EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="Познавательные" ,[1] [D]🟩 НТВ Стиль
+#EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="Познавательные" ,[2] [E][100] НТВ Стиль
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/20037/index.m3u8
-#EXTINF:-1 group-title="Познавательные" ,[1] [E]🟩 Тонус
+#EXTINF:-1 group-title="Познавательные" ,[1] [E][100] Тонус
 http://194.143.148.28:8080/Mir24/mpegts
-#EXTINF:-1 group-title="Развлекательные" ,[1] [B]🟩 Смотрим 100% Праздник
+#EXTINF:-1 group-title="Развлекательные" ,[1] [B][100] Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
-#EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Развлекательные" ,[1] [D]🟩 Суббота!
+#EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Развлекательные" ,[1] [D][<100] Суббота!
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/826/index.m3u8
-#EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Развлекательные" ,[3] [X]🟥 Суббота!
+#EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Развлекательные" ,[1] [D][100] Суббота!
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/9103/index.m3u8
-#EXTINF:-1 tvg-id="soyuz" tvg-logo="https://iptvx.one/picons/soyuz.png" group-title="Религиозные" ,[1] [D]🟨 Союз
+#EXTINF:-1 tvg-id="soyuz" tvg-logo="https://iptvx.one/picons/soyuz.png" group-title="Религиозные" ,[1] [D][100] Союз
 http://cb163385.amazzin.pw/iptv/MLLNWFWVC3H9YNUQTDBDHZGK/2016/index.m3u8
