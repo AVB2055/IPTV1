@@ -13,8 +13,8 @@ http://31.131.141.195:8000/play/1050/index.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1  group-title="🇷🇺Федеральные",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="🇷🇺Федеральные",Карусель​
-https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 group-title="🇷🇺Федеральные",Карусель
+http://31.131.141.195:8000/play/1080/index.m3u8
 #EXTINF:-1  group-title="🇷🇺Федеральные",ОТР
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=CFlEl7z6OslQkX3XQDlvsQ&e=2093306701&scheme=https
 #EXTINF:-1  group-title="🇷🇺Федеральные",ТВЦ
@@ -451,8 +451,6 @@ http://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1  group-title="🧒Детские",NikNik-TV
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1 group-title="🧒Детские",Карусель
-http://31.131.141.195:8000/play/1080/index.m3u8
 #EXTINF:-1  group-title="🧒Детские",СоюзМультфильм
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1  group-title="🧒Детские",Чип и Дейл
